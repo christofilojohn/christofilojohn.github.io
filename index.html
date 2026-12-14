@@ -10,6 +10,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="main.css">
+    <!-- Test theme: Cooked look. Remove these two lines to go back to the aurora design. -->
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="cooked.css">
 </head>
 <body>
 
@@ -17,13 +20,30 @@
     <nav class="nav">
         <a href="#top" class="nav-logo">ic.</a>
         <div class="nav-links" id="navLinks">
-            <a href="#federated">Federated&nbsp;Learning</a>
-            <a href="#experience">Experience</a>
-            <a href="#publications">Publications</a>
-            <a href="#projects">Projects</a>
-            <a href="#awards">Awards</a>
-            <a href="#gallery">Gallery</a>
-            <a href="https://towardsdatascience.com/voting-on-features-federated-feature-selection-without-sharing-data/" target="_blank" rel="noopener">Article</a>
+            <div class="nav-group">
+                <button class="nav-trigger" type="button" aria-expanded="false">Research <i class="fas fa-chevron-down"></i></button>
+                <div class="nav-menu">
+                    <a href="#federated">Federated Learning</a>
+                    <a href="#publications">Publications &amp; talks</a>
+                    <a href="https://towardsdatascience.com/voting-on-features-federated-feature-selection-without-sharing-data/" target="_blank" rel="noopener">Article <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <div class="nav-group">
+                <button class="nav-trigger" type="button" aria-expanded="false">Work <i class="fas fa-chevron-down"></i></button>
+                <div class="nav-menu">
+                    <a href="#experience">Experience</a>
+                    <a href="#projects">Projects</a>
+                </div>
+            </div>
+            <div class="nav-group">
+                <button class="nav-trigger" type="button" aria-expanded="false">About <i class="fas fa-chevron-down"></i></button>
+                <div class="nav-menu">
+                    <a href="#about">About me</a>
+                    <a href="#awards">Awards</a>
+                    <a href="#education">Education</a>
+                    <a href="#gallery">Gallery</a>
+                </div>
+            </div>
             <a href="#contact">Contact</a>
         </div>
         <div class="nav-sep"></div>
@@ -145,7 +165,7 @@
                 <div class="proof reveal">
                     <i class="fas fa-people-group"></i>
                     <h3>Hackathons</h3>
-                    <p>CMU × NVIDIA FL Hackathon: 3 team awards for a biobank-scale FLARE + AWS prototype. Cross-TRE federated analysis at the Nordic Biobank × NVIDIA hackathon.</p>
+                    <p>Won the Swarm Engineering Hackathon (Durable Intelligence × Anthropic × Microsoft). CMU × NVIDIA FL Hackathon: 3 team awards for a biobank-scale FLARE + AWS prototype. Cross-TRE federated analysis at the Nordic Biobank × NVIDIA hackathon.</p>
                 </div>
             </div>
 
@@ -674,6 +694,13 @@
                 <div class="award reveal">
                     <i class="fas fa-trophy"></i>
                     <div>
+                        <h3>Swarm Engineering Hackathon Winner</h3>
+                        <p>Durable Intelligence × Anthropic × Microsoft · Dec 2026</p>
+                    </div>
+                </div>
+                <div class="award reveal">
+                    <i class="fas fa-trophy"></i>
+                    <div>
                         <h3>Best Student Paper</h3>
                         <p>IEEE FLTA 2025, Dubrovnik · Sep 2025</p>
                     </div>
@@ -770,6 +797,18 @@
                 <h2 class="section-title">Life &amp; Adventures</h2>
             </div>
             <div class="gallery reveal">
+                <figure class="gallery-item" data-title="Swarm Engineering Hackathon — Winners on stage">
+                    <img src="images/swarm_hackathon_stage.jpg" alt="Winning teams on stage at the Swarm Engineering Hackathon, Durable Intelligence × Anthropic × Microsoft" loading="lazy">
+                    <figcaption class="gallery-caption">Swarm Engineering Hackathon — winners</figcaption>
+                </figure>
+                <figure class="gallery-item" data-title="Swarm Engineering Hackathon — Team selfie">
+                    <img src="images/swarm_hackathon_team.jpg" alt="Team selfie on stage at the Swarm Engineering Hackathon" loading="lazy">
+                    <figcaption class="gallery-caption">Swarm Engineering Hackathon — team</figcaption>
+                </figure>
+                <figure class="gallery-item" data-title="Swarm Engineering Hackathon — The stage">
+                    <img src="images/swarm_hackathon_venue.jpg" alt="Swarm Engineering stage at Microsoft" loading="lazy">
+                    <figcaption class="gallery-caption">Swarm Engineering stage, Microsoft</figcaption>
+                </figure>
                 <figure class="gallery-item" data-title="Federate AI Summit 2026, Boston">
                     <img src="images/federate_summit_talk.jpg" alt="Federate AI Summit 2026, Boston" loading="lazy">
                     <figcaption class="gallery-caption">Federate AI Summit 2026, Boston</figcaption>
@@ -1042,6 +1081,150 @@
             toTop.classList.toggle('show', window.scrollY > 600);
         }, { passive: true });
         toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    </script>
+    <!-- Test theme extras: dropdown menus and collapsed detail. Remove with cooked.css to restore the original page. -->
+    <script>
+        // ---------- Nav dropdowns ----------
+        const navGroups = document.querySelectorAll('.nav-group');
+        const closeMenus = () => navGroups.forEach(g => {
+            g.classList.remove('open');
+            g.querySelector('.nav-trigger').setAttribute('aria-expanded', 'false');
+        });
+        navGroups.forEach(group => {
+            const trigger = group.querySelector('.nav-trigger');
+            trigger.addEventListener('click', () => {
+                const willOpen = !group.classList.contains('open');
+                closeMenus();
+                if (willOpen) { group.classList.add('open'); trigger.setAttribute('aria-expanded', 'true'); }
+            });
+            group.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenus));
+            // Hovering one menu closes any other that was opened by a click, so two are never open together.
+            group.addEventListener('mouseenter', () => navGroups.forEach(other => {
+                if (other === group) return;
+                other.classList.remove('open');
+                other.querySelector('.nav-trigger').setAttribute('aria-expanded', 'false');
+            }));
+        });
+        document.addEventListener('click', e => { if (!e.target.closest('.nav-group')) closeMenus(); });
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenus(); });
+
+        // ---------- Less text up front: keep the first point, fold the rest ----------
+        const fold = (label, className) => {
+            const details = document.createElement('details');
+            details.className = className;
+            const summary = document.createElement('summary');
+            summary.textContent = label;
+            details.appendChild(summary);
+            return details;
+        };
+        document.querySelectorAll('.timeline-item .bullets, .pub .bullets').forEach(list => {
+            const extra = [...list.children].slice(1);
+            if (!extra.length) return;
+            const details = fold(`${extra.length} more`, 'more');
+            const rest = document.createElement('ul');
+            rest.className = 'bullets';
+            extra.forEach(li => rest.appendChild(li));
+            details.appendChild(rest);
+            list.after(details);
+        });
+        // ---------- Carousels: each card list becomes one swipeable row with previous / next buttons ----------
+        const makeCarousel = (track, label) => {
+            const cards = [...track.children];
+            if (cards.length < 2) return;
+            track.classList.add('carousel-track');
+            const bar = document.createElement('div');
+            bar.className = 'carousel-bar';
+            bar.innerHTML = '<span class="carousel-count"></span>'
+                + `<button class="carousel-btn" type="button" aria-label="Previous ${label}"><i class="fas fa-arrow-left"></i></button>`
+                + `<button class="carousel-btn" type="button" aria-label="Next ${label}"><i class="fas fa-arrow-right"></i></button>`;
+            track.before(bar);
+            const [prev, next] = bar.querySelectorAll('button');
+            const count = bar.querySelector('.carousel-count');
+            cards.forEach(c => c.classList.add('visible'));
+            const gap = () => parseFloat(getComputedStyle(track).columnGap) || 0;
+            const step = () => cards[0].getBoundingClientRect().width + gap();
+            const perPage = () => Math.max(1, Math.floor((track.clientWidth + gap()) / step()));
+            const sync = () => {
+                const max = track.scrollWidth - track.clientWidth;
+                prev.disabled = track.scrollLeft <= 2;
+                next.disabled = track.scrollLeft >= max - 2;
+                bar.hidden = max <= 2;
+                const first = next.disabled && max > 2
+                    ? cards.length - perPage() + 1
+                    : Math.min(cards.length, Math.round(track.scrollLeft / step()) + 1);
+                const last = Math.min(cards.length, first + perPage() - 1);
+                // one card on screen reads "7 of 7", several read "4\u20136 of 13"
+                count.textContent = `${last > first ? `${first}\u2013${last}` : first} of ${cards.length}`;
+            };
+            prev.addEventListener('click', () => track.scrollBy({ left: -step() * perPage() }));
+            next.addEventListener('click', () => track.scrollBy({ left: step() * perPage() }));
+            track.addEventListener('scroll', sync, { passive: true });
+            window.addEventListener('resize', sync);
+            sync();
+        };
+        [['.projects-grid', 'projects'], ['.pub-list', 'publications'], ['.talks', 'talks'],
+         ['.awards-grid', 'awards'], ['.edu-grid', 'education'], ['#gallery .gallery', 'photos']]
+            .forEach(([selector, label]) => document.querySelectorAll(selector).forEach(t => makeCarousel(t, label)));
+
+        // ---------- Experience: dates on the left, a rail in the middle, one card per role ----------
+        const timeline = document.querySelector('#experience .timeline');
+        if (timeline) {
+            timeline.classList.add('xp');
+            timeline.closest('.card')?.classList.add('xp-wrap');
+            timeline.querySelectorAll('.timeline-item').forEach(item => {
+                const h3 = item.querySelector('h3');
+                const date = item.querySelector('.date');
+                if (!h3 || !date) return;
+                // "Dublin \u2014 Aug 2025 \u2013 Aug 2026 \u00b7 Supervisor: \u2026" -> where / when / extra
+                let rest = date.innerHTML.trim(), where = '', extra = '';
+                const dash = rest.indexOf(' \u2014 ');
+                if (dash > -1) { where = rest.slice(0, dash); rest = rest.slice(dash + 3); }
+                const cut = rest.search(/ \u00b7 | \(/);
+                if (cut > -1) {
+                    extra = rest.slice(cut).replace(/^ \u00b7 /, '').replace(/^ \(([\s\S]*)\)$/, '$1');
+                    rest = rest.slice(0, cut);
+                }
+                const meta = document.createElement('div');
+                meta.className = 'xp-meta';
+                meta.innerHTML = `<span class="xp-when">${rest}</span>` + (where ? `<span class="xp-where">${where}</span>` : '');
+
+                const org = h3.querySelector('.org');
+                const role = (h3.firstChild?.textContent ?? '').replace(/\s*\u00b7\s*$/, '').trim();
+                const body = document.createElement('div');
+                body.className = 'xp-body';
+                const head = document.createElement('div');
+                head.className = 'xp-head';
+                if (role) h3.textContent = role;
+                head.appendChild(h3);
+                if (/present/i.test(rest)) {
+                    item.classList.add('current');
+                    head.insertAdjacentHTML('beforeend', '<span class="xp-now">Now</span>');
+                }
+                body.appendChild(head);
+                if (org) {
+                    const line = document.createElement('p');
+                    line.className = 'xp-org';
+                    line.appendChild(org);
+                    if (extra) line.insertAdjacentHTML('beforeend', `<span class="xp-extra">${extra}</span>`);
+                    body.appendChild(line);
+                }
+                date.remove();
+                [...item.children].forEach(child => body.appendChild(child));
+                item.append(meta, body);
+            });
+        }
+
+        // Skill chip cards move behind one expander; "How I work" stays visible.
+        const bento = document.querySelector('#about .bento');
+        if (bento) {
+            const cards = [...bento.children].filter(c => !c.classList.contains('span-all'));
+            const details = fold('Skills and tools', 'more more-block');
+            const grid = document.createElement('div');
+            grid.className = 'bento';
+            cards.forEach(c => { c.classList.add('visible'); grid.appendChild(c); });
+            details.appendChild(grid);
+            bento.after(details);
+        }
     </script>
 </body>
 </html>
