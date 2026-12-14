@@ -827,6 +827,12 @@ footer {
 .fl-figure { display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: 22px; }
 .fl-figure img { border-radius: var(--radius-sm); background: #fff; width: 100%; }
 .fl-figure figcaption { font-size: 0.85rem; color: var(--text-faint); text-align: center; }
+.avail { display: flex; flex-direction: column; align-items: center; gap: 10px; margin-top: 10px; }
+.avail-label { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-faint); }
+.avail-logos { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.avail-logos a { display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px; border: 2px solid var(--ink, #1a1a1a); border-radius: 999px; font-weight: 600; font-size: 0.95rem; color: #1a1a1a; text-decoration: none; background: #fff; transition: transform 0.15s; }
+.avail-logos a:hover { transform: translateY(-2px); }
+.fl-figure .avail img { width: auto; height: 26px; border: 0; border-radius: 0; background: none; }
 
 .fl-proof { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 18px; }
 .proof {
