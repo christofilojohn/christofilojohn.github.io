@@ -941,6 +941,7 @@ footer {
 }
 .sub-heading i { color: var(--accent); }
 .fe-venues .sub-heading { margin-top: 0; }
+.news-earlier { margin: 56px 0 20px; }
 .talks { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
 .talk {
     position: relative;
