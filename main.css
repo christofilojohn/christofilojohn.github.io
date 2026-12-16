@@ -1026,6 +1026,8 @@ footer {
     background-size: 16px 16px;
 }
 .thumb-art > * { position: relative; }
+.project-thumb img.app-icon { width: 88px; height: 88px; object-fit: contain; border-radius: 22%; box-shadow: 0 6px 18px rgba(0,0,0,0.25); }
+.project-card:hover .project-thumb img.app-icon { transform: scale(1.06); }
 .thumb-green  { background: linear-gradient(135deg, #059669, #0f766e); }
 .thumb-amber  { background: linear-gradient(135deg, #d97706, #b45309); }
 .thumb-blue   { background: linear-gradient(135deg, #2563eb, #0e7490); }
