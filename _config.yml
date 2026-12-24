@@ -1,0 +1,18 @@
+# GitHub Pages builds the site with Jekyll. To add a blog post, copy
+# _drafts/template.md to _posts/YYYY-MM-DD-short-name.md, fill it in and push.
+title: John Christofilogiannis
+description: ML research engineer specialising in federated learning.
+url: https://christofilojohn.github.io
+author: John Christofilogiannis
+repository: christofilojohn/christofilojohn.github.io
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post, permalink: "/blog/:title/" }
+
+# Never published on the site. "cv" holds personal contact details.
+exclude: [cv, Gemfile, Gemfile.lock, vendor, node_modules, wrangler.jsonc]

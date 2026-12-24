@@ -1,0 +1,40 @@
+---
+layout: site
+---
+<article>
+    <header class="page-head post-head">
+        <a class="link" href="/blog/">All posts</a>
+        <h1>{{ page.title | escape }}</h1>
+        <p class="post-when">{{ page.when }}</p>
+    </header>
+    <main class="section section-first">
+        {%- if page.photos %}
+        <div class="{% if page.photos.size == 3 %}summit-photos{% else %}gallery{% endif %} post-photos">
+            {%- for p in page.photos %}
+            <figure class="gallery-item{% if forloop.first %} summit-main{% endif %}" data-title="{{ p.alt | escape }}">
+                <img src="{{ p.src }}" alt="{{ p.alt | escape }}"{% if p.position %} style="object-position: {{ p.position }}"{% endif %}>
+                <figcaption class="gallery-caption">{{ p.caption }}</figcaption>
+            </figure>
+            {%- endfor %}
+        </div>
+        {%- endif %}
+        <div class="post-body">
+            {{ content }}
+            {%- if page.links %}
+            <p class="post-links">
+                {%- for l in page.links %}
+                <a href="{{ l.url }}" target="_blank" rel="noopener" class="project-link">{{ l.label }} <i class="fas fa-arrow-right"></i></a>
+                {%- endfor %}
+            </p>
+            {%- endif %}
+        </div>
+        <nav class="post-nav" aria-label="More posts">
+            {%- if page.previous %}
+            <a href="{{ page.previous.url }}"><span>Older</span>{{ page.previous.title | escape }}</a>
+            {%- endif %}
+            {%- if page.next %}
+            <a href="{{ page.next.url }}" class="newer"><span>Newer</span>{{ page.next.title | escape }}</a>
+            {%- endif %}
+        </nav>
+    </main>
+</article>

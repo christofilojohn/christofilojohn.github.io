@@ -1,4 +1,4 @@
-// Shared by index.html, projects.html and gallery.html
+// Shared by every page through _layouts/site.html
 
 // ---------- Mobile menu ----------
 const menuBtn = document.getElementById('menuBtn');

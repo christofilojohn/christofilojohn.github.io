@@ -1,39 +1,9 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>John Christofilogiannis — Federated Learning &amp; ML Research Engineer</title>
-    <meta name="description" content="John Christofilogiannis — ML research engineer specialising in federated learning. Creator of Feature Election (Best Student Paper, IEEE FLTA 2025; merged into NVIDIA FLARE). MSc Intelligent Systems (Distinction), Trinity College Dublin.">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="main.css?v=20261224">
-    <link rel="stylesheet" href="cooked.css?v=20261224">
-</head>
-<body>
-
-    <!-- Navigation -->
-    <nav class="nav">
-        <a href="#top" class="nav-logo" aria-label="Home">jc.</a>
-        <div class="nav-links" id="navLinks">
-            <a href="#federated">Research</a>
-            <a href="#projects">Projects</a>
-            <a href="#experience">Experience</a>
-            <a href="#publications">Publications</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
-        </div>
-        <div class="nav-sep"></div>
-        <div class="nav-icons">
-            <a href="https://www.instagram.com/john.christofilojohn/" target="_blank" rel="noopener" title="Instagram"><i class="fab fa-instagram"></i></a>
-            <a href="https://www.linkedin.com/in/christofilogiannis/" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-            <a href="https://www.github.com/christofilojohn" target="_blank" rel="noopener" title="GitHub"><i class="fab fa-github"></i></a>
-            <button class="mobile-menu-btn" id="menuBtn" aria-label="Menu"><i class="fas fa-bars"></i></button>
-        </div>
-    </nav>
-
+---
+layout: site
+full_title: "John Christofilogiannis — Federated Learning & ML Research Engineer"
+description: "John Christofilogiannis — ML research engineer specialising in federated learning. Creator of Feature Election (Best Student Paper, IEEE FLTA 2025; merged into NVIDIA FLARE). MSc Intelligent Systems (Distinction), Trinity College Dublin."
+image: /images/profile.jpeg
+---
     <!-- Hero -->
     <header class="hero" id="top">
         <div class="hero-content">
@@ -117,22 +87,17 @@
                 </a>
                 <div id="news" class="latest reveal">
                     <h3 class="sub-heading">Latest</h3>
+                    {%- for post in site.posts limit: 2 %}
                     <article>
-                        <img src="images/swarm_hackathon_stage.jpg" alt="Winning teams on stage at the Swarm Engineering Hackathon" loading="lazy">
+                        <img src="{{ post.photos[0].src }}" alt="" loading="lazy">
                         <div>
-                            <h4>Won the Swarm Engineering Hackathon</h4>
-                            <p>Durable Intelligence × Anthropic × Microsoft, Mountain View · Dec 2026</p>
-                            <a class="link" href="https://www.youtube.com/watch?v=ygnBblneDLY" target="_blank" rel="noopener">Watch the video</a>
+                            <h4>{{ post.title | escape }}</h4>
+                            <p>{{ post.when }}</p>
+                            <a class="link" href="{{ post.url }}">Read more</a>
                         </div>
                     </article>
-                    <article>
-                        <img src="images/federate_summit_talk.jpg" alt="Giving the Feature Election talk at the Federate AI Summit" loading="lazy">
-                        <div>
-                            <h4>Spoke at the Federate AI Summit</h4>
-                            <p>Feature Election talk and poster, Boston · Oct 2026</p>
-                            <a class="link" href="gallery.html">See the photos</a>
-                        </div>
-                    </article>
+                    {%- endfor %}
+                    <p class="latest-all"><a class="link" href="/blog/">All posts</a></p>
                 </div>
             </div>
         </section>
@@ -241,104 +206,61 @@
                 <h2 class="section-title">Experience</h2>
             </div>
             <div class="rows">
-                <article class="row reveal">
-                    <p class="row-meta">Aug 2025 – Aug 2026<span>Dublin</span></p>
+                <article class="row row-narrow reveal">
+                    <p class="row-meta">2026</p>
                     <div>
-                        <h3>MSc Dissertation Researcher</h3>
-                        <p class="row-sub">Trinity College Dublin · Supervisor: Prof. Vinny Cahill</p>
-                        <ul class="bullets">
-                            <li>Multi-agent reinforcement learning (MAPPO, IPPO) in PyTorch for motorway traffic management — Distinction (76%)</li>
-                            <li>Showed that the representation given to the centralised critic decides whether it beats independent learners; a compact agent-specific input closed the gap. Paper in preparation</li>
-                        </ul>
+                        <h3>Multi-agent RL research</h3>
+                        <p class="row-sub"><strong>Trinity College Dublin</strong></p>
+                        <p class="row-sub">A compact agent-specific input to the centralised critic closed the gap with independent learners in motorway traffic control. Paper in preparation.</p>
                     </div>
                 </article>
-                <article class="row reveal">
-                    <p class="row-meta">Dec 2024 – Jul 2025<span>Remote</span></p>
+                <article class="row row-narrow reveal">
+                    <p class="row-meta">2025</p>
                     <div>
-                        <h3>ML &amp; Computer Vision Researcher</h3>
-                        <p class="row-sub">Hellenic Centre for Marine Research · Cure4Aqua (EU-funded)</p>
-                        <ul class="bullets">
-                            <li>Benchmarked YOLO v8–v12 under real conditions (YOLOv12s reached mAP 0.81 / 0.91), published as a first-author <a class="link" href="https://www.sciencedirect.com/science/article/pii/S0144860925001736" target="_blank" rel="noopener">paper in Aquacultural Engineering</a></li>
-                            <li>Curated large stereo image datasets and built the data pipeline and AI-assisted annotation tool the marine biologists relied on</li>
-                        </ul>
+                        <h3>ML &amp; computer vision research</h3>
+                        <p class="row-sub"><strong>Hellenic Centre for Marine Research</strong></p>
+                        <p class="row-sub">Real-time fish health detection on stereo underwater imagery, published as a first-author <a class="link" href="https://www.sciencedirect.com/science/article/pii/S0144860925001736" target="_blank" rel="noopener">journal paper</a>.</p>
                     </div>
                 </article>
-                <article class="row reveal">
-                    <p class="row-meta">Sep 2024 – May 2025<span>Chania</span></p>
+                <article class="row row-narrow reveal">
+                    <p class="row-meta">2025</p>
                     <div>
-                        <h3>AI Researcher, MEng Thesis</h3>
-                        <p class="row-sub">Technical University of Crete · Supervisor: Prof. Sotiris Ioannidis</p>
-                        <ul class="bullets">
-                            <li>Designed FLASH / Feature Election, which led to the Best Student Paper at IEEE FLTA 2025 and the upstream NVIDIA FLARE integration</li>
-                        </ul>
+                        <h3>Federated learning research</h3>
+                        <p class="row-sub"><strong>Technical University of Crete</strong></p>
+                        <p class="row-sub">Designed Feature Election: Best Student Paper at IEEE FLTA 2025, merged into NVIDIA FLARE.</p>
                     </div>
                 </article>
-                <article class="row reveal">
-                    <p class="row-meta">Oct 2023 – Present</p>
+                <article class="row row-narrow reveal">
+                    <p class="row-meta">2023</p>
                     <div>
-                        <h3>Software Engineer (part-time)</h3>
-                        <p class="row-sub">Aquark</p>
-                        <ul class="bullets">
-                            <li>Building <a class="link" href="https://github.com/AquarkGR/Trident" target="_blank" rel="noopener">Trident</a>, an open-source planner/executor agent pipeline across Claude Code, the OpenAI Agents SDK and a local Qwen model</li>
-                            <li>Software and websites for the company</li>
-                        </ul>
+                        <h3>Computer vision research internship</h3>
+                        <p class="row-sub"><strong>Heriot-Watt University, <a class="link" href="https://bioml.eu.org/team/" target="_blank" rel="noopener">BCML Lab</a></strong></p>
+                        <p class="row-sub">Anomaly detection for histopathology, with an industry partner.</p>
                     </div>
                 </article>
-                <article class="row reveal">
-                    <p class="row-meta">Jul – Aug 2023<span>Edinburgh</span></p>
+                <article class="row row-narrow reveal">
+                    <p class="row-meta">2023</p>
                     <div>
-                        <h3>Computer Vision Research Intern</h3>
-                        <p class="row-sub">Heriot-Watt University, <a class="link" href="https://bioml.eu.org/team/" target="_blank" rel="noopener">BCML Lab</a></p>
-                        <ul class="bullets">
-                            <li>Anomaly detection for fish-gill histopathology with biotech company EpitogenX, with automated <a class="link" href="https://qupath.github.io/" target="_blank" rel="noopener">QuPath</a> workflows in Groovy</li>
-                        </ul>
-                    </div>
-                </article>
-                <article class="row reveal">
-                    <p class="row-meta">Jan – Jul 2023<span>Chania</span></p>
-                    <div>
-                        <h3>Software Developer</h3>
-                        <p class="row-sub"><a class="link" href="https://www.tucer.tuc.gr/el/archiki" target="_blank" rel="noopener">TUCer Autonomous Racing Team</a></p>
-                        <ul class="bullets">
-                            <li>Autonomous driving algorithms with ROS and Python; competed in <a class="link" href="https://www.shellecomarathon.com/about/previous-seasons/2023-programme-on-track/regional-europe.html" target="_blank" rel="noopener">Shell Eco-marathon 2023</a>, Nogaro, France</li>
-                        </ul>
+                        <h3>Autonomous driving software</h3>
+                        <p class="row-sub"><strong><a class="link" href="https://www.tucer.tuc.gr/el/archiki" target="_blank" rel="noopener">TUCer Autonomous Racing Team</a></strong></p>
+                        <p class="row-sub">Competed in Shell Eco-marathon 2023 in Nogaro, France.</p>
                     </div>
                 </article>
             </div>
             <h3 id="education" class="sub-heading reveal">Education</h3>
             <div class="rows">
-                <article class="row reveal">
-                    <p class="row-meta">2025 – 2026<span>Dublin</span></p>
+                <article class="row row-narrow reveal">
+                    <p class="row-meta">2026</p>
                     <div>
                         <h3>MSc Computer Science — Intelligent Systems</h3>
-                        <p class="row-sub">Trinity College Dublin · <strong>Distinction (75%)</strong></p>
-                        <ul class="bullets">
-                            <li>Information Retrieval 94%; 90%+ in coursework including Reinforcement Learning and Multi-agent Systems</li>
-                        </ul>
+                        <p class="row-sub"><strong>Trinity College Dublin · Distinction</strong></p>
                     </div>
                 </article>
-                <article class="row reveal">
-                    <p class="row-meta">2019 – 2025<span>Chania</span></p>
-                    <div>
-                        <h3>MEng Electrical &amp; Computer Engineering (5-year integrated)</h3>
-                        <p class="row-sub">Technical University of Crete · <strong>8.13 / 10</strong></p>
-                        <ul class="bullets">
-                            <li>10/10 in Distributed Systems, Computer Security and Computer Organization; 9/10 in Reinforcement Learning</li>
-                        </ul>
-                    </div>
-                </article>
-                <article class="row reveal">
+                <article class="row row-narrow reveal">
                     <p class="row-meta">2025</p>
                     <div>
-                        <h3><a class="link" href="https://school2025.flta-conference.org/" target="_blank" rel="noopener">FLTA Federated Learning Summer School</a></h3>
-                        <p class="row-sub">Hands-on with Flower, Scaleout, NVIDIA FLARE and P2PFL</p>
-                    </div>
-                </article>
-                <article class="row reveal">
-                    <p class="row-meta">2016 – 2019</p>
-                    <div>
-                        <h3>High School</h3>
-                        <p class="row-sub">PIERCE — The American College of Greece · Student Board member (3 years), maths competition distinctions</p>
+                        <h3>MEng Electrical &amp; Computer Engineering</h3>
+                        <p class="row-sub"><strong>Technical University of Crete</strong></p>
                     </div>
                 </article>
             </div>
@@ -406,7 +328,7 @@
                 <aside class="reveal">
                     <h3 class="sub-heading">Talks &amp; posters</h3>
                     <ul class="mini-list">
-                        <li><strong>Federate AI Summit, Boston</strong><span>Talk + poster · Oct 2026 · <a class="link" href="gallery.html">Photos</a></span></li>
+                        <li><strong>Federate AI Summit, Boston</strong><span>Talk + poster · Oct 2026 · <a class="link" href="/blog/federate-ai-summit-boston/">Read more</a></span></li>
                         <li><strong>NVIDIA FLARE Day</strong><span>Talk · Sep 2026 · <a class="link" href="https://www.nvidia.com/en-us/on-demand/session/flareday2026-flare26a09/" target="_blank" rel="noopener">Watch</a></span></li>
                         <li><strong>Flower AI Summit</strong><span>Poster · 2026 · <a class="link" href="https://flower.ai/apps/christofilojohn/feature-election" target="_blank" rel="noopener">App</a></span></li>
                         <li><strong>IEEE FLTA, Dubrovnik</strong><span>Paper talk · Sep 2025</span></li>
@@ -429,17 +351,9 @@
             <div class="section-header reveal">
                 <h2 class="section-title">About</h2>
             </div>
-            <div class="about-layout reveal">
-                <div>
-                    <p class="lead">ML research engineer with first-author research in federated ML and computer vision. I've also trained multi-agent RL policies for traffic control and shipped LLM-powered apps.</p>
-                    <p class="langs">Greek (native) · English (C1, IELTS 8.0) · French (A1) · Chinese (HSK2) · EU citizen</p>
-                </div>
-                <ul class="bullets">
-                    <li><strong>I ship to production:</strong> Irish Tunes went from concept to a deployed web app; my first-ever NVIDIA FLARE contribution was merged upstream.</li>
-                    <li><strong>I pick up slack:</strong> hired at HCMR for ML, I also built the data pipeline and annotation tool the scientists relied on.</li>
-                    <li><strong>I measure before optimising:</strong> benchmark on real-world conditions, keep pipelines reproducible and documented.</li>
-                    <li><strong>I learn new stacks fast:</strong> shipped a native Swift/Metal app from a Python/C++ background.</li>
-                </ul>
+            <div class="about-intro reveal">
+                <p class="lead">ML research engineer with first-author research in federated ML and computer vision. I've also trained multi-agent RL policies for traffic control and shipped LLM-powered apps.</p>
+                <p class="langs">Greek (native) · English (C1, IELTS 8.0) · French (A1) · Chinese (HSK2) · EU citizen</p>
             </div>
             <details class="skills reveal">
                 <summary>Skills and tools</summary>
@@ -489,20 +403,3 @@
             </div>
         </section>
     </main>
-
-    <footer>
-        <p>© 2026 John Christofilogiannis — designed &amp; built with care</p>
-    </footer>
-
-    <!-- Lightbox -->
-    <div class="lightbox" id="lightbox" role="dialog" aria-label="Image viewer">
-        <span class="lightbox-close" id="lightboxClose">&times;</span>
-        <img id="lightboxImg" src="" alt="">
-    </div>
-
-    <!-- Scroll to top -->
-    <button class="to-top" id="toTop" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
-
-    <script src="site.js?v=20261224"></script>
-</body>
-</html>
