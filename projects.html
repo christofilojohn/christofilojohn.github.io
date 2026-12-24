@@ -3,230 +3,241 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>John's Projects</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <title>Projects — John Christofilogiannis</title>
+    <meta name="description" content="Projects by John Christofilogiannis: federated learning, agent swarms, retrieval, computer vision, and native apps.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css?v=20261224">
+    <link rel="stylesheet" href="cooked.css?v=20261224">
 </head>
 <body>
-    <header>
-        <!-- Navbar will be loaded here -->
-        <nav id="navbar">
-            <div class="nav-brand"></div>
-            <div class="nav-items" id="navItems">
-                <a href="index.html">Home</a>
-                <a href="projects.html">Projects</a>
-                <a href="art.html">Art</a>
-                <a href="https://www.instagram.com/john.christofilojohn/" target="_blank" class="instagram-icon">
-                    <i class="fab fa-instagram"></i>
-                </a>
-                <a href="https://www.linkedin.com/in/john-christofilogiannis-baa407248/" target="_blank" class="linkedin-icon">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="https://www.github.com/christofilojohn" target="_blank" class="social-icon github-icon">
-                    <i class="fab fa-github"></i>
-                </a>
-            </div>
-        </nav>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <a href="index.html" class="nav-logo" aria-label="Home">jc.</a>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html#federated">Research</a>
+            <a href="index.html#projects">Projects</a>
+            <a href="index.html#experience">Experience</a>
+            <a href="index.html#publications">Publications</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+        <div class="nav-sep"></div>
+        <div class="nav-icons">
+            <a href="https://www.instagram.com/john.christofilojohn/" target="_blank" rel="noopener" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/christofilogiannis/" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://www.github.com/christofilojohn" target="_blank" rel="noopener" title="GitHub"><i class="fab fa-github"></i></a>
+            <button class="mobile-menu-btn" id="menuBtn" aria-label="Menu"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <header class="page-head">
+        <h1>All projects</h1>
+        <p>Research code, hackathon builds and apps.</p>
     </header>
 
     <main>
-
-        <section class="container">
-            <div class="profile-header">
-                <img src="images/profile.png" alt="John Christofilogiannis" class="profile-pic">
-                <div>
-                    <h1>John Christofilogiannis</h1>
-                    <p>5th Year Student in School of Electrical and Computer Engineering at TUC</p>
-                </div>
+        <section class="section section-first">
+            <div class="projects-grid">
+                <article class="project-card reveal">
+                    <div class="project-thumb"><img src="images/projects/feature_election_diagram.svg" alt="FLASH feature election diagram" loading="lazy"></div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">Federated Learning</span>
+                            <span class="project-tag">NVIDIA FLARE</span>
+                        </div>
+                        <h3>FLASH / Feature Election</h3>
+                        <p>A distributed algorithm that coordinates many independent data holders to find the most informative features without pooling their data, on heterogeneous (non-IID) data. Merged upstream into NVIDIA FLARE and launched on Flower Hub.</p>
+                        <a href="https://github.com/parasecurity/FLASH" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> View on GitHub</a>
+                        <a href="https://flower.ai/apps/christofilojohn/feature-election" target="_blank" rel="noopener" class="project-link"><i class="fas fa-seedling"></i> Flower Hub</a>
+                        <a href="https://github.com/NVIDIA/NVFlare/tree/main/examples/advanced/feature_election" target="_blank" rel="noopener" class="project-link"><i class="fas fa-microchip"></i> NVIDIA FLARE example</a>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-thumb"><img src="images/swarm_hackathon_stage.jpg" alt="Winning teams on stage at the Swarm Engineering Hackathon" loading="lazy"></div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">Agent swarms</span>
+                            <span class="project-tag">Python</span>
+                        </div>
+                        <h3>Banjo Aeronautics <span class="award-pill"><i class="fas fa-trophy"></i> Hackathon Winner</span></h3>
+                        <p>Winning project at the Swarm Engineering Hackathon (Durable Intelligence × Anthropic × Microsoft). An agent swarm and a live ground dashboard running a simulated space program: tracking revenue, station health and rivals, advising the next move, and opening incidents when revenue drops.</p>
+                        <a href="https://github.com/lbakshi/systems-of-intelligence-hackathon" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="https://www.youtube.com/watch?v=ygnBblneDLY" target="_blank" rel="noopener" class="project-link"><i class="fab fa-youtube"></i> Watch the video</a>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-thumb thumb-art thumb-green"><i class="fas fa-music"></i><span>Irish Tunes</span></div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">RAG</span>
+                            <span class="project-tag">LLM serving</span>
+                        </div>
+                        <h3>Irish Tunes <span class="award-pill"><i class="fas fa-trophy"></i> AI Quest Top Award</span></h3>
+                        <p>Teaches Irish (Gaeilge) through traditional songs. Retrieval over a curated corpus with an Irish-specialist 24B LLM, behind an LLM serving layer with automatic model fallback. €1.6k prize + €32k in compute.</p>
+                        <a href="https://irish-tunes.vercel.app" target="_blank" rel="noopener" class="project-link"><i class="fas fa-up-right-from-square"></i> Try it live</a>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-thumb thumb-art thumb-blue"><i class="fas fa-hard-drive"></i><span>winapfs</span></div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">C / C++</span>
+                            <span class="project-tag">File systems</span>
+                        </div>
+                        <h3>winapfs</h3>
+                        <p>Mac (APFS) disks on Windows as ordinary drive letters. Runs the Linux APFS driver in user mode over WinFsp. Beta, with experimental write support.</p>
+                        <a href="https://christofilojohn.github.io/winapfs/" target="_blank" rel="noopener" class="project-link"><i class="fas fa-up-right-from-square"></i> Website</a>
+                        <a href="https://github.com/christofilojohn/winapfs" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-thumb thumb-art thumb-amber"><img class="app-icon" src="images/projects/hora_icon.png?v=2" alt="Hora app icon" width="88" height="88" loading="lazy"><span>Hora</span></div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">iOS · iPadOS</span>
+                            <span class="project-tag">Focus timer</span>
+                        </div>
+                        <h3>Hora: Honest Timers</h3>
+                        <p>A calm focus timer for iPhone and iPad, for brains that lose track of time. See time shrink, run over without guilt and keep an honest log. No accounts, no tracking.</p>
+                        <a href="https://apps.apple.com/app/hora-honest-timers/id6836967851" target="_blank" rel="noopener" class="project-link"><i class="fab fa-app-store-ios"></i> Download on the App Store</a>
+                        <a href="https://horaapp.pages.dev" target="_blank" rel="noopener" class="project-link"><i class="fas fa-up-right-from-square"></i> Website</a>
+                        <a href="https://github.com/christofilojohn/hora-app" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-thumb"><img src="images/projects/architecture_dark.png" alt="Hybrid search architecture" loading="lazy"></div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">Information Retrieval</span>
+                            <span class="project-tag">Apache Lucene</span>
+                        </div>
+                        <h3>Hybrid Search Engine</h3>
+                        <p>BM25 lexical retrieval fused with SentenceTransformer dense retrieval via Reciprocal Rank Fusion — +27% MAP over BM25 on Cranfield (trec_eval), with parameter sweeps.</p>
+                        <a href="https://github.com/christofilojohn/A-poor-mans-hybrid-search" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> View on GitHub</a>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-thumb thumb-art thumb-amber"><i class="fas fa-rss"></i><span>Agent Feed</span></div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">Local LLM</span>
+                            <span class="project-tag">RAG</span>
+                        </div>
+                        <h3>Agent Feed</h3>
+                        <p>An AI-assisted RSS reader on a local, open LLM. Files articles into your topics by meaning, summarises and translates them, and answers questions with citations to its sources.</p>
+                        <a href="https://github.com/christofilojohn/AgentFeed" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> View on GitHub</a>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-thumb thumb-art thumb-blue"><i class="fas fa-dna"></i><span>FedGen · Cross-TRE</span></div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">NVIDIA FLARE</span>
+                            <span class="project-tag">AWS</span>
+                        </div>
+                        <h3>Federated Biobank Analysis</h3>
+                        <p>Team FedGen: end-to-end FL prototype on NVIDIA FLARE + AWS for biobank-scale disease subtyping and genetic analysis (CMU × NVIDIA). Plus cross-TRE federated analytics that run where sensitive data lives (Nordic Biobank × NVIDIA).</p>
+                        <a href="https://osf.io/preprints/biohackrxiv/5psfj_v1" target="_blank" rel="noopener" class="project-link"><i class="fas fa-file-lines"></i> Read the preprint</a>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-thumb thumb-art thumb-violet"><i class="fas fa-users-rays"></i><span>PearArena</span></div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">P2P</span>
+                            <span class="project-tag">Hyperswarm</span>
+                        </div>
+                        <h3>PearArena</h3>
+                        <p>Serverless peer-to-peer live-engagement platform (Q&amp;A wall, trivia, party game) on Pear runtime, Hypercore and Hyperswarm. Built in a team of 4 at HackUPC, Barcelona.</p>
+                        <a href="https://github.com/christofilojohn/PearArena" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="https://devpost.com/software/pearwall" target="_blank" rel="noopener" class="project-link"><i class="fas fa-trophy"></i> Devpost</a>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-thumb thumb-art thumb-teal"><i class="fas fa-road"></i><span>sumoMacGUI</span></div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">SwiftUI</span>
+                            <span class="project-tag">Metal</span>
+                        </div>
+                        <h3>sumoMacGUI</h3>
+                        <p>Native macOS GUI for Eclipse SUMO traffic simulations, built with SwiftUI, Metal and TraCI — the simulator front-end behind my multi-agent RL dissertation.</p>
+                        <a href="https://sumo-mac-gui.jchr2001.workers.dev/" target="_blank" rel="noopener" class="project-link"><i class="fas fa-up-right-from-square"></i> Website</a>
+                        <a href="https://github.com/christofilojohn/sumoMacGUI" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-thumb thumb-art thumb-rose"><i class="fas fa-cube"></i><span>GroundSense</span></div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">3D segmentation</span>
+                            <span class="project-tag">ARKit · LiDAR</span>
+                        </div>
+                        <h3>GroundSense</h3>
+                        <p>Open-vocabulary 3D scene segmentation and querying for visually impaired users: an iPhone streams RGB + LiDAR depth to a YOLO-Seg and depth-fusion backend that answers by voice and warns of obstacles.</p>
+                        <a href="https://github.com/christofilojohn/GroundSense" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> View on GitHub</a>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-thumb"><img src="images/projects/MacVision.png" alt="Mac Percept menu bar app" loading="lazy"></div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">On-device ML</span>
+                            <span class="project-tag">macOS</span>
+                        </div>
+                        <h3>Mac Percept</h3>
+                        <p>A macOS menu bar utility that runs on-device computer vision models in real time.</p>
+                        <a href="https://perceptapp.pages.dev/" target="_blank" rel="noopener" class="project-link"><i class="fas fa-up-right-from-square"></i> Website</a>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-thumb"><img src="images/projects/YOLO_tool.png" alt="YOLO AI-assisted annotation tool" loading="lazy"></div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">YOLO</span>
+                            <span class="project-tag">Computer Vision</span>
+                        </div>
+                        <h3>YOLO AI-Assisted Annotation Tool</h3>
+                        <p>AI-assisted annotation tool with YOLO model integration, built for classifying Mediterranean fish fin quality at HCMR and adaptable to any binary classification project.</p>
+                        <a href="https://github.com/christofilojohn/YOLO-Annotation-Tool" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> View on GitHub</a>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-thumb"><img src="images/projects/unity_tuc_project.png" alt="3D puzzle-adventure Unity game" loading="lazy"></div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">Game Dev</span>
+                            <span class="project-tag">Unity</span>
+                        </div>
+                        <h3>3D Puzzle-Adventure Game</h3>
+                        <p>Custom Unity game featuring original artwork and puzzle mechanics, with 3D graphics techniques and game physics.</p>
+                        <a href="https://github.com/christofilojohn/graphics_tuc_project" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> View on GitHub</a>
+                    </div>
+                </article>
             </div>
+            <h2 class="sub-heading">Earlier work</h2>
+            <ul class="bullets">
+                <li><a class="link" href="https://github.com/petrosmp/the_negotiator" target="_blank" rel="noopener">The Negotiator</a> — neural-network negotiation agent for multi-agent systems</li>
+                <li><a class="link" href="https://github.com/petrosmp/distsys_mapreduce" target="_blank" rel="noopener">Map-Reduce on Kubernetes</a> — Longhorn storage and real-time cluster monitoring</li>
+                <li><a class="link" href="https://github.com/christofilojohn/LargeAndSocialNetworks" target="_blank" rel="noopener">Network Queueing Simulator</a> — FCFS vs SITA for large-scale networks</li>
+                <li><a class="link" href="https://github.com/christofilojohn/Digits-Classifier-Naive-Bayesian" target="_blank" rel="noopener">Naive Bayes digits classifier</a> — separates 0s and 1s by aspect ratio</li>
+                <li><a class="link" href="https://github.com/christofilojohn/ImageDownscaler" target="_blank" rel="noopener">Image Downscaler</a> — resizes 16:9 images to common resolutions with OpenCV</li>
+                <li>Coursework in private repos — MIPS processor in VHDL, deep Q-learning video recommender, Unix security tools in C and Bash</li>
+            </ul>
         </section>
-        <div id="projects" class="container">
-
-        <div class="projects-grid">
-                <div class="project-card game-dev">
-                    <div class="project-image">
-                    <img src="images/projects/unity_tuc_project.png" alt="3D Puzzle-Adventure Unity game">
-                    </div>
-                    <div class="project-content">
-                        <div class="tags">
-                          <span class="primary-tag">Game Dev</span>
-                          <span class="secondary-tag">Unity</span>
-                          <span class="secondary-tag">3D</span>
-                        </div>
-                        <span class="project-date">2024</span>
-                        <h2 class="project-title">3D Puzzle-Adventure Unity game</h2>
-                        <p class="project-description">A Unity game for a TUC project, along with some custom art made by me.</p>
-                        <a class="project-link-github" href="https://github.com/christofilojohn/graphics_tuc_project"><i class="fab fa-github"></i> Github Repo</a>
-                    </div>
-                </div>
-                <!-- <img src="path-to-project-2-image.jpg" alt="Project 2 Image" class="project-image"> -->
-
-                <div class="project-card machine-learning">
-                    <div class="project-image">
-                    <img src="images/projects/negotiator.jpg" alt="The Negotiator image">
-                    </div>
-                    <div class="project-content">
-                        <div class="tags">
-                          <span class="primary-tag">Multiagent Systems</span>
-                          <span class="secondary-tag">Machine Learning</span>
-                          <span class="secondary-tag">Negotiations</span>
-                          <span class="secondary-tag">Game Theory</span>
-                          <span class="secondary-tag">Python</span>
-                        </div>
-                    <span class="project-date">January 2024</span>
-                    <h2 class="project-title">The Negotiator does not negotiate</h2>
-                    <p class="project-description">Multiagent Systems course project, Research paper implementation. Uses ML (Neural Network) to pick the best agent from each round and win. Team project with Petros Bimpiris.</p>
-                    <a class="project-link-github" href="https://github.com/petrosmp/the_negotiator"><i class="fab fa-github"></i> Github Repo</a>
-                    </div>
-                </div>
-
-                <div class="project-card security">
-                    <div class="project-image">
-                    <img src="images/projects/DS_project.png" alt="Distributed Systems Project">
-                    </div>
-                    <div class="project-content">
-                        <div class="tags">
-                          <span class="primary-tag">Distributed Systems</span>
-                          <span class="secondary-tag">Kubernetes</span>
-                          <span class="secondary-tag">Python</span>
-                          <span class="secondary-tag">Flask</span>
-                          <span class="secondary-tag">Paper Implementation</span>
-                        </div>
-                        <span class="project-date">June 2024</span>
-                        <h2 class="project-title">Map-Reduce: Distributed Systems project</h2>
-                        <p class="project-description">A Kubernetes project and Map-Reduce Research Paper implementaion. We used multiple frameworks and modules like longhorn for long term storage and headlamp for cluster monitoring. Team project with Petros Bimpiris and Georgios Staygiannoudakis.</p>
-                        <a class="project-link-github" href="https://github.com/petrosmp/distsys_mapreduce"><i class="fab fa-github"></i> Github Repo</a>
-                    </div>
-                </div>
-
-                <div class="project-card machine-learning">
-                    <div class="project-image">
-                    <img src="images/projects/federated_learning.webp" alt="Federated Learning Illustration">
-                    </div>
-                    <div class="project-content">
-                        <div class="tags">
-                          <span class="primary-tag">Federated Learning</span>
-                          <span class="secondary-tag">Machine Learning</span>
-                          <span class="secondary-tag">Networks</span>
-                        </div>
-                    <span class="project-date">2024</span>
-                    <h2 class="project-title">Federated Learning: TUC Autonomous Agents project</h2>
-                    <p class="project-description">A course project that is also part of my diploma thesis.</p>
-                    <a class="project-link" href="index_autonomous_agents.html">🌐 View Site</a>
-                    </div>
-                </div>
-
-<!--                <div class="project-card multiagent-systems">-->
-<!--&lt;!&ndash;                    <div class="project-image">&ndash;&gt;-->
-<!--&lt;!&ndash;                    <img src="images/projects/federated_learning.webp" alt="Federated Learning Illustration">&ndash;&gt;-->
-<!--&lt;!&ndash;                    </div>&ndash;&gt;-->
-<!--                    <div class="project-content">-->
-<!--                        <div class="tags">-->
-<!--                          <span class="primary-tag">Federated Learning</span>-->
-<!--                          <span class="secondary-tag">Machine Learning</span>-->
-<!--                          <span class="secondary-tag">Networks</span>-->
-<!--                        </div>-->
-<!--                    <span class="project-date">2024</span>-->
-<!--                    <h2 class="project-title">Federated Learning: TUC Autonomous Agents project</h2>-->
-<!--                    <p class="project-description">A course project that is also part of my diploma thesis.</p>-->
-<!--                    <a class="project-link" href="index_autonomous_agents.html">🌐 View Site</a>-->
-<!--                </div>-->
-<!--                </div>-->
-
-                <div class="project-card networks">
-                    <div class="project-image">
-                    <img src="images/projects/large_and_social.png" alt="Large and Social Networks Experiment">
-                    </div>
-                    <div class="project-content">
-                        <div class="tags">
-                          <span class="primary-tag">Networks</span>
-                          <span class="secondary-tag">Python</span>
-                        </div>
-                    <span class="project-date">July 2024</span>
-                    <h2 class="project-title">Large and Social Networks: FCFS/SITA Queueing</h2>
-                    <p class="project-description">A course project on simulating 2 large network queueing methods.Team project with Kostantinos Karalis.</p>
-                    <a class="project-link-github" href="https://github.com/christofilojohn/LargeAndSocialNetworks"><i class="fab fa-github"></i> Github Repo</a>
-                    </div>
-                </div>
-                <!-- <img src="path-to-project-2-image.jpg" alt="Project 2 Image" class="project-image"> -->
-
-                <div class="project-card machine-learning">
-                    <div class="project-content">
-                    <span class="project-date">July 2023 - Now</span>
-                    <h2 class="project-title">ML/Image Processing: Qupath annotation handler and Tiles Exporter</h2>
-                    <p class="project-description">Qupath image anotation and export automation tools using Groovy handled by a Python tkinter GUI app.
-                    </p>
-                    <a class="project-link">Coming Soon</a>
-                </div>
-                </div>
-                <!-- <img src="path-to-project-2-image.jpg" alt="Project 2 Image" class="project-image"> -->
-
-
-                <div class="project-card machine-learning">
-                    <div class="project-image">
-                        <img src="images/projects/Random_samples_of_0_and_1.png" alt="Digits 0 and 1 from mnist">
-                    </div>
-                    <div class="project-content">
-                    <div class="tags">
-                          <span class="primary-tag">Machine Learning</span>
-                          <span class="secondary-tag">Classification</span>
-                    </div>
-
-                    <span class="project-date">November 2023</span>
-                    <h2 class="project-title"> ML: Digits Classifier Naive Bayesian</h2>
-                    <p class="project-description"> A simple Naive Bayesian classifier that works with 0s and 1s taken from the sklearn
-                        “load_digits” dataset, and classifies them based on their aspect ratio for experimental purposes.</p>
-                    <a href="https://github.com/christofilojohn/Digits-Classifier-Naive-Bayesian" class="project-link-github"><i class="fab fa-github"></i> View on GitHub</a>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-content">
-                    <span class="project-date">June 2023</span>
-                    <h2 class="project-title"> Image Processing: Python image Downscaler</h2>
-                    <p class="project-description">A python program that downscales 16 by 9 aspect ratio images to popular resolutions using openCV2
-                        for experimental and utilitarian purposes.</p>
-                        <a href="https://github.com/christofilojohn/ImageDownscaler" class="project-link-github"><i class="fab fa-github"></i> View on GitHub</a>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-content">
-                    <span class="project-date">2023</span>
-                    <h2 class="project-title"> Reinforcement Learning: Q-Learning and deep Q-learning recommendations agent</h2>
-                    <p class="project-description">A Python project that tested different algorithms and implementations and tried to solve a custom video recommendations problem for a TUC course project.</p>
-                    <a class="project-link">Private Repo</a>
-                    </div>
-                </div>
-
-                <div class="project-card security">
-                    <div class="project-content">
-                    <span class="project-date">2022-2023</span>
-                    <h2 class="project-title"> Security: Computer and Systems Security projects</h2>
-                    <p class="project-description">Multiple projects in Unix, C, Bash about system and network security and monitoring for TUC course projects.</p>
-                    <a class="project-link">Private Repo</a>
-                </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-content">
-                    <span class="project-date">2022</span>
-                    <h2 class="project-title"> Hardware Programming: Computer Organization, MIPS processor in VHDL</h2>
-                    <p class="project-description"> Creation of a MIPS processor with FPGAs using VHDL for a TUC course project.</p>
-                    <a class="project-link">Private Repo</a>
-                </div>
-                </div>
-
-            <!-- Project 2 -->
-
-            <!-- More projects can be added following the same structure -->
-        </div>
-        </div>
     </main>
 
     <footer>
-        <p>&copy; 2024 John Christofilogiannis</p>
+        <p>© 2026 John Christofilogiannis — designed &amp; built with care</p>
     </footer>
-    <script src="scripts.js"></script>
+
+    <!-- Scroll to top -->
+    <button class="to-top" id="toTop" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="site.js?v=20261224"></script>
 </body>
 </html>

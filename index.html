@@ -3,47 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>John Christofilogiannis — Federated Learning & ML Research Engineer</title>
+    <title>John Christofilogiannis — Federated Learning &amp; ML Research Engineer</title>
     <meta name="description" content="John Christofilogiannis — ML research engineer specialising in federated learning. Creator of Feature Election (Best Student Paper, IEEE FLTA 2025; merged into NVIDIA FLARE). MSc Intelligent Systems (Distinction), Trinity College Dublin.">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="main.css?v=20261216">
-    <!-- Test theme: Cooked look. Remove these two lines to go back to the aurora design. -->
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="cooked.css?v=20261216">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css?v=20261224">
+    <link rel="stylesheet" href="cooked.css?v=20261224">
 </head>
 <body>
 
     <!-- Navigation -->
     <nav class="nav">
-        <a href="#top" class="nav-logo">ic.</a>
+        <a href="#top" class="nav-logo" aria-label="Home">jc.</a>
         <div class="nav-links" id="navLinks">
-            <div class="nav-group">
-                <button class="nav-trigger" type="button" aria-expanded="false">Research <i class="fas fa-chevron-down"></i></button>
-                <div class="nav-menu">
-                    <a href="#federated">Federated Learning</a>
-                    <a href="#publications">Publications &amp; talks</a>
-                    <a href="https://towardsdatascience.com/voting-on-features-federated-feature-selection-without-sharing-data/" target="_blank" rel="noopener">Article <i class="fas fa-arrow-up-right-from-square"></i></a>
-                </div>
-            </div>
-            <div class="nav-group">
-                <button class="nav-trigger" type="button" aria-expanded="false">Work <i class="fas fa-chevron-down"></i></button>
-                <div class="nav-menu">
-                    <a href="#experience">Experience</a>
-                    <a href="#projects">Projects</a>
-                </div>
-            </div>
-            <div class="nav-group">
-                <button class="nav-trigger" type="button" aria-expanded="false">About <i class="fas fa-chevron-down"></i></button>
-                <div class="nav-menu">
-                    <a href="#about">About me</a>
-                    <a href="#awards">Awards</a>
-                    <a href="#education">Education</a>
-                    <a href="#gallery">Gallery</a>
-                </div>
-            </div>
+            <a href="#federated">Research</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#publications">Publications</a>
+            <a href="#about">About</a>
             <a href="#contact">Contact</a>
         </div>
         <div class="nav-sep"></div>
@@ -51,15 +30,12 @@
             <a href="https://www.instagram.com/john.christofilojohn/" target="_blank" rel="noopener" title="Instagram"><i class="fab fa-instagram"></i></a>
             <a href="https://www.linkedin.com/in/christofilogiannis/" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
             <a href="https://www.github.com/christofilojohn" target="_blank" rel="noopener" title="GitHub"><i class="fab fa-github"></i></a>
-            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fas fa-sun"></i></button>
             <button class="mobile-menu-btn" id="menuBtn" aria-label="Menu"><i class="fas fa-bars"></i></button>
         </div>
     </nav>
 
     <!-- Hero -->
     <header class="hero" id="top">
-        <div class="aurora"><span class="blob-3"></span></div>
-        <div class="hero-grid-overlay"></div>
         <div class="hero-content">
             <!-- Federated network: the avatar is the aggregator, data owners orbit around it -->
             <div class="fl-orbit" aria-hidden="true">
@@ -97,13 +73,11 @@
             </div>
             <p class="hero-eyebrow">Federated Learning · Agent Swarms · Reinforcement Learning</p>
             <h1>John <span class="gradient-text">Christofilogiannis</span></h1>
-            <p class="hero-subtitle"><span id="typewriter"></span><span class="cursor"></span></p>
+            <p class="hero-subtitle">I build models that learn across data silos without moving the data.</p>
             <div class="hero-creds">
                 <span class="cred"><i class="fas fa-trophy"></i> Best Student Paper · IEEE FLTA 2025</span>
                 <span class="cred"><i class="fas fa-medal"></i> Winner · Anthropic Swarm Engineering Hackathon</span>
                 <span class="cred"><i class="fas fa-code-merge"></i> Algorithm merged into NVIDIA FLARE</span>
-                <span class="cred"><i class="fas fa-microphone"></i> Speaker · NVIDIA FLARE Day &amp; Federate AI Summit</span>
-                <span class="cred"><i class="fas fa-graduation-cap"></i> MSc Distinction · Trinity College Dublin</span>
             </div>
             <div class="hero-cta">
                 <a href="#federated" class="btn btn-primary"><i class="fas fa-diagram-project"></i> My Federated Learning Work</a>
@@ -115,430 +89,73 @@
 
     <main>
 
-        <!-- Federated Learning spotlight -->
+        <!-- Federated Learning -->
         <section id="federated" class="section">
             <div class="section-header reveal">
-                <span class="section-num">01</span>
-                <h2 class="section-title">Federated Learning — my core expertise</h2>
+                <h2 class="section-title">Federated Learning</h2>
             </div>
             <div class="fl-spotlight">
-                <div class="card fl-intro reveal">
-                    <p class="lead">I build machine learning that goes to the data instead of pooling it. My method <strong>Feature Election</strong> lets independent sites agree on the most informative features of high-dimensional, non-IID data without sharing a single row.</p>
-                    <p>It won <strong>Best Student Paper at IEEE FLTA 2025</strong>, passed the NVIDIA FLARE core team's code review, tests and CI and was <strong>merged upstream</strong>, launched the same day on <strong>Flower Hub</strong>, and I've presented it at <strong>NVIDIA FLARE Day 2026</strong> and the <strong>Federate AI Summit in Boston</strong>.</p>
-                    <div class="chips">
-                        <span class="chip">NVIDIA FLARE</span>
-                        <span class="chip">Flower</span>
-                        <span class="chip">Federated feature selection</span>
-                        <span class="chip">Federated HPO</span>
-                        <span class="chip">Non-IID data</span>
-                        <span class="chip">Cross-site analytics</span>
-                        <span class="chip">PyTorch</span>
-                        <span class="chip">Docker · Kubernetes · AWS</span>
-                    </div>
-                    <div class="fl-actions">
-                        <a href="https://towardsdatascience.com/voting-on-features-federated-feature-selection-without-sharing-data/" target="_blank" rel="noopener" class="project-link"><i class="fas fa-newspaper"></i> Read the article on Towards Data Science <i class="fas fa-arrow-right"></i></a>
-                        <a href="https://github.com/NVIDIA/NVFlare/tree/main/examples/advanced/feature_election" target="_blank" rel="noopener" class="project-link"><i class="fas fa-microchip"></i> In NVIDIA FLARE <i class="fas fa-arrow-right"></i></a>
-                        <a href="https://flower.ai/apps/christofilojohn/feature-election" target="_blank" rel="noopener" class="project-link"><i class="fas fa-seedling"></i> On Flower Hub <i class="fas fa-arrow-right"></i></a>
-                        <a href="https://github.com/parasecurity/FLASH" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> FLASH on GitHub <i class="fas fa-arrow-right"></i></a>
-                    </div>
+                <div class="fl-intro reveal">
+                    <p class="lead">I build machine learning that goes to the data instead of pooling it. My method <strong>Feature Election</strong> lets independent sites agree on the most informative features without sharing a single row.</p>
+                    <p>It won <strong>Best Student Paper at IEEE FLTA 2025</strong>, passed the NVIDIA FLARE core team's review and was <strong>merged upstream</strong>.</p>
+                    <a href="https://towardsdatascience.com/voting-on-features-federated-feature-selection-without-sharing-data/" target="_blank" rel="noopener" class="project-link">Read the article <i class="fas fa-arrow-right"></i></a>
                 </div>
-                <figure class="card fl-figure reveal">
-                    <img src="images/projects/feature_election_diagram.svg" alt="Feature Election data flow: clients score features locally, the server aggregates votes into a global mask" loading="lazy">
-                    <figcaption>Feature Election: each site scores features locally; only votes travel to the server.</figcaption>
-                    <div class="avail">
-                        <span class="avail-label">Available in</span>
-                        <div class="avail-logos">
-                            <a href="https://github.com/NVIDIA/NVFlare/tree/main/examples/advanced/feature_election" target="_blank" rel="noopener"><img src="images/logos/nvidia.png" alt="" width="40" height="26">NVIDIA FLARE</a>
-                            <a href="https://flower.ai/apps/christofilojohn/feature-election" target="_blank" rel="noopener"><img src="images/logos/flower.png" alt="" width="30" height="30">Flower</a>
-                        </div>
+                <figure class="fl-figure reveal">
+                    <img src="images/projects/feature_election_diagram.svg" alt="Feature Election: how the freedom degree sets which client-selected features enter the global mask" loading="lazy">
+                    <figcaption>Each site scores features locally; only votes travel to the server.</figcaption>
+                    <div class="avail-logos">
+                        <a href="https://github.com/NVIDIA/NVFlare/tree/main/examples/advanced/feature_election" target="_blank" rel="noopener"><img src="images/logos/nvidia.png" alt="" width="40" height="26">NVIDIA FLARE</a>
+                        <a href="https://flower.ai/apps/christofilojohn/feature-election" target="_blank" rel="noopener"><img src="images/logos/flower.png" alt="" width="30" height="30">Flower</a>
                     </div>
                 </figure>
             </div>
-            <div class="fl-proof">
-                <div class="proof reveal">
-                    <i class="fas fa-flask"></i>
-                    <h3>Research</h3>
-                    <p>FLASH: federated feature selection + hyperparameter optimisation. Best Student Paper, IEEE FLTA 2025. MEng thesis on feature selection in FL.</p>
-                </div>
-                <div class="proof reveal">
-                    <i class="fas fa-code-merge"></i>
-                    <h3>Open source</h3>
-                    <p>Feature Election merged into <a class="link" href="https://nvidia.github.io/NVFlare/" target="_blank" rel="noopener">NVIDIA FLARE</a> after core-team review; same-day launch on Flower Hub.</p>
-                </div>
-                <div class="proof reveal">
-                    <i class="fas fa-microphone-lines"></i>
-                    <h3>Talks</h3>
-                    <p><a class="link" href="https://www.nvidia.com/en-us/on-demand/session/flareday2026-flare26a09/" target="_blank" rel="noopener">NVIDIA FLARE Day 2026</a>, Federate AI Summit 2026 (Boston, talk + poster), Flower AI Summit 2026 (poster).</p>
-                </div>
-                <div class="proof reveal">
-                    <i class="fas fa-people-group"></i>
-                    <h3>Hackathons</h3>
-                    <p>Won the Swarm Engineering Hackathon (Durable Intelligence × Anthropic × Microsoft). CMU × NVIDIA FL Hackathon: 3 team awards for a biobank-scale FLARE + AWS prototype. Cross-TRE federated analysis at the Nordic Biobank × NVIDIA hackathon.</p>
-                </div>
-            </div>
-
-            <!-- Feature Election on stage -->
             <div class="fe-stage">
                 <a class="video-card reveal" href="https://www.nvidia.com/en-us/on-demand/session/flareday2026-flare26a09/" target="_blank" rel="noopener">
                     <img src="images/nvidia_flare_day_talk.jpg" alt="NVIDIA FLARE Day 2026 talk: Feature Election" loading="lazy">
                     <span class="video-play"><i class="fas fa-play"></i></span>
-                    <span class="video-label"><i class="fas fa-video"></i> Watch the talk · NVIDIA FLARE Day 2026</span>
+                    <span class="video-label">Watch the talk · NVIDIA FLARE Day 2026</span>
                 </a>
-                <div class="fe-venues reveal">
-                    <h3 class="sub-heading"><i class="fas fa-earth-europe"></i> Feature Election, presented at</h3>
-                    <ol class="venues">
-                        <li>
-                            <span class="talk-date">Sep 2025</span>
-                            <div><strong>IEEE FLTA 2025</strong>, Dubrovnik: paper talk, <em>Best Student Paper</em> · <a class="link" href="https://ieeexplore.ieee.org/document/11336571" target="_blank" rel="noopener">paper</a></div>
-                        </li>
-                        <li>
-                            <span class="talk-date">2026</span>
-                            <div><strong>Flower AI Summit 2026</strong>: poster · <a class="link" href="https://flower.ai/apps/christofilojohn/feature-election" target="_blank" rel="noopener">Flower Hub app</a></div>
-                        </li>
-                        <li>
-                            <span class="talk-date">Sep 2026</span>
-                            <div><strong>NVIDIA FLARE Day 2026</strong>: talk · <a class="link" href="https://www.nvidia.com/en-us/on-demand/session/flareday2026-flare26a09/" target="_blank" rel="noopener">video</a> · <a class="link" href="https://github.com/NVIDIA/NVFlare/tree/main/examples/advanced/feature_election" target="_blank" rel="noopener">FLARE example</a></div>
-                        </li>
-                        <li>
-                            <span class="talk-date">Oct 2026</span>
-                            <div><strong>Federate AI Summit 2026</strong>, Boston: talk + poster · <a class="link" href="#news-federate">photos</a></div>
-                        </li>
-                    </ol>
-                </div>
-            </div>
-        </section>
-
-        <!-- Latest: Swarm Engineering Hackathon win -->
-        <section id="news" class="section">
-            <div class="section-header reveal">
-                <span class="section-num">02</span>
-                <h2 class="section-title">Latest — Swarm Engineering Hackathon win</h2>
-            </div>
-            <div class="summit reveal">
-                <div class="summit-text">
-                    <span class="badge"><i class="fas fa-trophy"></i> December 2026 · Mountain View</span>
-                    <h3>Banjo Aeronautics wins the Swarm Engineering Hackathon</h3>
-                    <p>Our team, Banjo Aeronautics, won the Swarm Engineering Hackathon run by Durable Intelligence, Anthropic and Microsoft. We built an agent swarm that ran a simulated space program, plus a live ground dashboard that tracks revenue, station health and rivals, advises the next move, and opens an incident with causes and fixes whenever revenue drops.</p>
-                    <p>Everything ran as containers on Azure, defined as code so each teammate could bring their own tool in. The same trip took me to San Francisco for the Philoxenia SF visit.</p>
-                    <a href="https://www.youtube.com/watch?v=ygnBblneDLY" target="_blank" rel="noopener" class="project-link"><i class="fab fa-youtube"></i> Watch the video <i class="fas fa-arrow-right"></i></a>
-                    <a href="https://github.com/lbakshi/systems-of-intelligence-hackathon" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> The project on GitHub <i class="fas fa-arrow-right"></i></a>
-                </div>
-                <div class="summit-photos">
-                    <figure class="gallery-item summit-main" data-title="Swarm Engineering Hackathon — Winners on stage, December 2026">
-                        <img src="images/swarm_hackathon_stage.jpg" alt="Winning teams on stage at the Swarm Engineering Hackathon" loading="lazy" style="object-position: 50% 50%">
-                        <figcaption class="gallery-caption">Winners on stage</figcaption>
-                    </figure>
-                    <figure class="gallery-item" data-title="Swarm Engineering Hackathon — Team selfie, December 2026">
-                        <img src="images/swarm_hackathon_team.jpg" alt="Team selfie on stage at the Swarm Engineering Hackathon" loading="lazy">
-                        <figcaption class="gallery-caption">The team</figcaption>
-                    </figure>
-                    <figure class="gallery-item" data-title="Philoxenia SF visit — San Francisco by night">
-                        <img src="images/philoxenia_sf_night.jpg" alt="Group photo above the San Francisco skyline at night" loading="lazy">
-                        <figcaption class="gallery-caption">Philoxenia SF visit</figcaption>
-                    </figure>
-                </div>
-            </div>
-
-            <h3 id="news-federate" class="sub-heading news-earlier reveal"><i class="fas fa-clock-rotate-left"></i> Earlier — Federate AI Summit, Boston</h3>
-            <div class="summit reveal">
-                <div class="summit-text">
-                    <span class="badge"><i class="fas fa-calendar"></i> 20 October 2026</span>
-                    <h3>Feature Election: private feature selection for tabular data</h3>
-                    <p>I gave a talk and presented a poster on Feature Election at the Federate AI Summit in Boston, showing how independent data holders can pick the features that matter without ever pooling their data, and how it now ships inside NVIDIA FLARE and Flower.</p>
-                    <p>I also recorded an on-camera interview at the summit, and took the chance to visit MIT while in town.</p>
-                    <a href="https://towardsdatascience.com/voting-on-features-federated-feature-selection-without-sharing-data/" target="_blank" rel="noopener" class="project-link"><i class="fas fa-newspaper"></i> The ideas behind the talk, on Towards Data Science <i class="fas fa-arrow-right"></i></a>
-                </div>
-                <div class="summit-photos">
-                    <figure class="gallery-item summit-main" data-title="Talk at the Federate AI Summit, Boston">
+                <div id="news" class="latest reveal">
+                    <h3 class="sub-heading">Latest</h3>
+                    <article>
+                        <img src="images/swarm_hackathon_stage.jpg" alt="Winning teams on stage at the Swarm Engineering Hackathon" loading="lazy">
+                        <div>
+                            <h4>Won the Swarm Engineering Hackathon</h4>
+                            <p>Durable Intelligence × Anthropic × Microsoft, Mountain View · Dec 2026</p>
+                            <a class="link" href="https://www.youtube.com/watch?v=ygnBblneDLY" target="_blank" rel="noopener">Watch the video</a>
+                        </div>
+                    </article>
+                    <article>
                         <img src="images/federate_summit_talk.jpg" alt="Giving the Feature Election talk at the Federate AI Summit" loading="lazy">
-                        <figcaption class="gallery-caption">On stage at the Federate AI Summit</figcaption>
-                    </figure>
-                    <figure class="gallery-item" data-title="Interview at the Federate AI Summit">
-                        <img src="images/federate_summit_interview.jpg" alt="Filmed interview at the Federate AI Summit" loading="lazy">
-                        <figcaption class="gallery-caption">Summit interview</figcaption>
-                    </figure>
-                    <figure class="gallery-item" data-title="MIT, Cambridge MA">
-                        <img src="images/mit_boston.jpg" alt="In front of the MIT Great Dome" loading="lazy">
-                        <figcaption class="gallery-caption">MIT, Cambridge</figcaption>
-                    </figure>
+                        <div>
+                            <h4>Spoke at the Federate AI Summit</h4>
+                            <p>Feature Election talk and poster, Boston · Oct 2026</p>
+                            <a class="link" href="gallery.html">See the photos</a>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <!-- About -->
-        <section id="about" class="section">
-            <div class="section-header reveal">
-                <span class="section-num">03</span>
-                <h2 class="section-title">About</h2>
-            </div>
-            <div class="card about-summary reveal">
-                <p class="lead">ML research engineer whose core expertise is federated learning. I've published first-author research in federated ML and computer vision, trained multi-agent RL policies for traffic control, and shipped LLM-powered apps. MSc Intelligent Systems (Distinction) at Trinity College Dublin and a 5-year MEng in Electrical &amp; Computer Engineering.</p>
-            </div>
-            <div class="bento">
-                <div class="card reveal">
-                    <h3 class="card-label"><i class="fas fa-diagram-project"></i> Federated &amp; distributed ML</h3>
-                    <div class="chips">
-                        <span class="chip">NVIDIA FLARE</span>
-                        <span class="chip">Flower</span>
-                        <span class="chip">Feature selection</span>
-                        <span class="chip">Training-subset selection</span>
-                        <span class="chip">Non-IID benchmarking</span>
-                    </div>
-                </div>
-                <div class="card reveal">
-                    <h3 class="card-label"><i class="fas fa-magnifying-glass"></i> Search, retrieval &amp; RAG</h3>
-                    <div class="chips">
-                        <span class="chip">BM25 + dense retrieval</span>
-                        <span class="chip">Reciprocal Rank Fusion</span>
-                        <span class="chip">Apache Lucene</span>
-                        <span class="chip">trec_eval</span>
-                        <span class="chip">Grounded answers w/ citations</span>
-                        <span class="chip">🎓 TCD Information Retrieval · Distinction (94%)</span>
-                    </div>
-                </div>
-                <div class="card reveal">
-                    <h3 class="card-label"><i class="fas fa-brain"></i> Deep learning &amp; RL</h3>
-                    <div class="chips">
-                        <span class="chip">PyTorch</span>
-                        <span class="chip">TensorFlow</span>
-                        <span class="chip">scikit-learn</span>
-                        <span class="chip">Hugging Face</span>
-                        <span class="chip">MAPPO · IPPO</span>
-                        <span class="chip">YOLO v8–v12 fine-tuning</span>
-                        <span class="chip">CoreML · Metal</span>
-                    </div>
-                </div>
-                <div class="card reveal span-2">
-                    <h3 class="card-label"><i class="fas fa-robot"></i> AI agents &amp; LLM engineering</h3>
-                    <div class="chips">
-                        <span class="chip">Claude Code (daily, plugins)</span>
-                        <span class="chip">Anthropic API</span>
-                        <span class="chip">OpenAI Agents SDK</span>
-                        <span class="chip">Multi-agent pipelines (planner → builder)</span>
-                        <span class="chip">Tool use</span>
-                        <span class="chip">Prompt engineering</span>
-                        <span class="chip">Human-in-the-loop reporting</span>
-                        <span class="chip">Multi-model routing &amp; fallback</span>
-                        <span class="chip">Open models: Qwen</span>
-                        <span class="chip">Local inference: llama.cpp · MLX</span>
-                    </div>
-                    <p class="card-note">Building <a class="link" href="https://github.com/AquarkGR/Trident" target="_blank" rel="noopener">Trident</a>, an open-source prompt → plan → build agent pipeline with editions for Claude Code, the OpenAI Agents SDK and local Qwen models.</p>
-                </div>
-                <div class="card reveal">
-                    <h3 class="card-label"><i class="fas fa-code"></i> Engineering</h3>
-                    <div class="chips">
-                        <span class="chip"><i class="fab fa-python"></i> Python</span>
-                        <span class="chip"><i class="fab fa-java"></i> Java</span>
-                        <span class="chip"><i class="fas fa-terminal"></i> C/C++</span>
-                        <span class="chip"><i class="fab fa-swift"></i> Swift/Metal</span>
-                        <span class="chip"><i class="fas fa-database"></i> SQL</span>
-                        <span class="chip">FastAPI</span>
-                        <span class="chip"><i class="fab fa-docker"></i> Docker</span>
-                        <span class="chip">Kubernetes</span>
-                        <span class="chip"><i class="fab fa-aws"></i> AWS</span>
-                    </div>
-                </div>
-                <div class="card reveal span-all">
-                    <h3 class="card-label"><i class="fas fa-compass"></i> How I work</h3>
-                    <ul class="bullets">
-                        <li><strong>I ship to production:</strong> Irish Tunes went from concept to a deployed web app; my first-ever NVIDIA FLARE contribution was merged upstream.</li>
-                        <li><strong>I pick up slack:</strong> hired at HCMR for ML, I also built the data pipeline and annotation tool the scientists relied on.</li>
-                        <li><strong>I measure before optimising:</strong> benchmark on real-world conditions, keep pipelines reproducible and documented.</li>
-                        <li><strong>I learn new stacks fast:</strong> shipped a native Swift/Metal app from a Python/C++ background.</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="chips langs reveal">
-                <span class="chip">🇬🇷 Greek (native)</span>
-                <span class="chip">🇬🇧 English C1 · IELTS 8.0</span>
-                <span class="chip">🇫🇷 French A1</span>
-                <span class="chip">🇨🇳 Chinese HSK2</span>
-                <span class="chip">🇪🇺 EU citizen</span>
-            </div>
-        </section>
-
-        <!-- Experience -->
-        <section id="experience" class="section">
-            <div class="section-header reveal">
-                <span class="section-num">04</span>
-                <h2 class="section-title">Experience</h2>
-            </div>
-            <div class="card reveal">
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <h3>MSc Dissertation Researcher · <span class="org">Trinity College Dublin</span></h3>
-                        <span class="date">Dublin — Aug 2025 – Aug 2026 · Supervisor: Prof. Vinny Cahill</span>
-                        <ul class="bullets">
-                            <li>Multi-agent reinforcement learning (MAPPO, IPPO) in PyTorch for motorway traffic management — Distinction (76%)</li>
-                            <li>Showed that the representation given to the centralised critic decides whether it beats independent learners; a compact agent-specific input closed the gap. Paper in preparation</li>
-                            <li>Built <a class="link" href="https://sumo-mac-gui.jchr2001.workers.dev/" target="_blank" rel="noopener">sumoMacGUI</a>, a native macOS SwiftUI/Metal front-end for SUMO simulations</li>
-                        </ul>
-                    </div>
-                    <div class="timeline-item">
-                        <h3>ML &amp; Computer Vision Researcher · <span class="org">Hellenic Centre for Marine Research</span></h3>
-                        <span class="date">Remote — Dec 2024 – Jul 2025 · Cure4Aqua (EU-funded)</span>
-                        <ul class="bullets">
-                            <li>Curated large stereo image datasets (sanitisation, validation, augmentation) and selected the most valuable training subsets</li>
-                            <li>Benchmarked YOLO v8–v12 under real conditions — YOLOv12s reached mAP 0.81 / 0.91</li>
-                            <li>First-author <a class="link" href="https://www.sciencedirect.com/science/article/pii/S0144860925001736" target="_blank" rel="noopener">paper in Aquacultural Engineering</a></li>
-                            <li>Built the data pipeline and the AI-assisted annotation tool the marine biologists relied on</li>
-                        </ul>
-                    </div>
-                    <div class="timeline-item">
-                        <h3>AI Researcher, MEng Thesis · <span class="org">Technical University of Crete</span></h3>
-                        <span class="date">Chania — Sep 2024 – May 2025 · Supervisor: Prof. Sotiris Ioannidis</span>
-                        <ul class="bullets">
-                            <li>Designed FLASH / Feature Election — finding the most informative features across independent sites without pooling data</li>
-                            <li>Led to the Best Student Paper at IEEE FLTA 2025 and the upstream NVIDIA FLARE integration</li>
-                        </ul>
-                    </div>
-                    <div class="timeline-item">
-                        <h3>Software Engineer (part-time) · <span class="org">Aquark</span></h3>
-                        <span class="date">Oct 2023 – Present</span>
-                        <ul class="bullets">
-                            <li>Building <a class="link" href="https://github.com/AquarkGR/Trident" target="_blank" rel="noopener">Trident</a>, an open-source planner/executor agent pipeline across Claude Code, the OpenAI Agents SDK and a local Qwen model</li>
-                            <li>Software and websites for the company</li>
-                        </ul>
-                    </div>
-                    <div class="timeline-item">
-                        <h3>Computer Vision Research Intern · <span class="org">Heriot-Watt University, BCML Lab</span></h3>
-                        <span class="date">Edinburgh — Jul – Aug 2023 (<a class="link" href="https://bioml.eu.org/team/" target="_blank" rel="noopener">lab website</a>)</span>
-                        <ul class="bullets">
-                            <li>Anomaly detection for fish-gill histopathology in a joint academic–industry team with biotech company EpitogenX</li>
-                            <li>Automated <a class="link" href="https://qupath.github.io/" target="_blank" rel="noopener">QuPath</a> workflows in Groovy</li>
-                        </ul>
-                    </div>
-                    <div class="timeline-item">
-                        <h3>Software Developer · <span class="org">TUCer Autonomous Racing Team</span></h3>
-                        <span class="date">Chania — Jan – Jul 2023 (<a class="link" href="https://www.tucer.tuc.gr/el/archiki" target="_blank" rel="noopener">team website</a>)</span>
-                        <ul class="bullets">
-                            <li>Autonomous driving algorithms with ROS and Python; Arduino sensor integration</li>
-                            <li>Competed in <a class="link" href="https://www.shellecomarathon.com/about/previous-seasons/2023-programme-on-track/regional-europe.html" target="_blank" rel="noopener">Shell Eco-marathon 2023</a>, Nogaro, France</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Publications & Talks -->
-        <section id="publications" class="section">
-            <div class="section-header reveal">
-                <span class="section-num">05</span>
-                <h2 class="section-title">Publications &amp; Talks</h2>
-            </div>
-            <div class="pub-list">
-                <article class="pub reveal">
-                    <span class="pub-date">2025</span>
-                    <div>
-                        <span class="badge"><i class="fas fa-trophy"></i> Best Student Paper — IEEE FLTA 2025</span>
-                        <h3>FLASH: Federated Learning with Attribute Selection and Hyperparameter Optimization</h3>
-                        <p class="pub-meta">IEEE FLTA 2025, Dubrovnik · integrated into NVIDIA FLARE &amp; Flower</p>
-                        <p class="pub-links"><a class="link" href="https://ieeexplore.ieee.org/document/11336571" target="_blank" rel="noopener">IEEE Xplore</a> · <a class="link" href="https://zenodo.org/records/18596175" target="_blank" rel="noopener">Zenodo preprint</a></p>
-                        <p class="authors">I. Christofilogiannis, G. Valavanis, A. Shevtsov, I. Lamprou, S. Ioannidis</p>
-                    </div>
-                </article>
-                <article class="pub reveal">
-                    <span class="pub-date">2026</span>
-                    <div>
-                        <span class="badge"><i class="fas fa-book-open"></i> Journal · First author</span>
-                        <h3>Automatic Detection of Fin, Operculum &amp; Skin Deformities in Mediterranean Fish</h3>
-                        <p class="pub-meta">Aquacultural Engineering · YOLOv12s reaches mAP 0.81 (fin classification) and 0.91 (red-spot detection) with real-time inference on stereo underwater imagery</p>
-                        <p class="pub-links"><a class="link" href="https://www.sciencedirect.com/science/article/pii/S0144860925001736" target="_blank" rel="noopener">ScienceDirect (open access)</a></p>
-                        <p class="authors">I. Christofilogiannis, D. Georgopoulou, C. Vouidaskis, Z. Choulakis, D. Voskakis, N. Papandroulakis</p>
-                    </div>
-                </article>
-                <article class="pub reveal">
-                    <span class="pub-date">2026</span>
-                    <div>
-                        <span class="badge"><i class="fas fa-graduation-cap"></i> MSc Dissertation · Distinction</span>
-                        <h3>Multi-agent Reinforcement Learning for Travel Time Reliability</h3>
-                        <p class="pub-meta">Trinity College Dublin, MSc Computer Science (Intelligent Systems) · Supervisor: Prof. Vinny Cahill · <i class="fas fa-lock"></i> Closed access</p>
-                        <p class="pub-links"><a class="link" href="papers/christofilogiannis_dissertation_abstract.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Abstract (PDF)</a></p>
-                        <p class="authors">I. Christofilogiannis</p>
-                    </div>
-                </article>
-                <article class="pub reveal">
-                    <span class="pub-date">2026</span>
-                    <div>
-                        <span class="badge"><i class="fas fa-star"></i> Editor's Pick — Towards Data Science</span>
-                        <h3>Voting on Features: Federated Feature Selection Without Sharing Data</h3>
-                        <p class="pub-links"><a class="link" href="https://towardsdatascience.com/voting-on-features-federated-feature-selection-without-sharing-data/" target="_blank" rel="noopener">Read the article</a></p>
-                    </div>
-                </article>
-                <article class="pub reveal">
-                    <span class="pub-date">2026</span>
-                    <div>
-                        <h3>Towards Federated Learning Across Biobanks: Prototype Software from the 2026 CMU–NVIDIA Hackathon</h3>
-                        <p class="pub-meta">OSF / BioHackrXiv · 100+ authors</p>
-                        <p class="pub-links"><a class="link" href="https://osf.io/preprints/biohackrxiv/5psfj_v1" target="_blank" rel="noopener">BioHackrXiv</a></p>
-                    </div>
-                </article>
-                <article class="pub reveal">
-                    <span class="pub-date">2025</span>
-                    <div>
-                        <h3>Non-invasive Monitoring of Fish Morphometric Traits Using YOLO-based Computer Vision in Aquaculture</h3>
-                        <p class="pub-meta"><a class="link" href="https://www.aquaeas.org" target="_blank" rel="noopener">Aquaculture Europe 25</a>, Valencia</p>
-                    </div>
-                </article>
-                <article class="pub reveal">
-                    <span class="pub-date">2025</span>
-                    <div>
-                        <h3>Feature Selection in the Federated Machine Learning Setting</h3>
-                        <p class="pub-meta">MEng diploma thesis — <a class="link" href="https://dias.library.tuc.gr/view/103131?locale=en" target="_blank" rel="noopener">Technical University of Crete repository</a></p>
-                    </div>
-                </article>
-            </div>
-
-            <h3 class="sub-heading reveal"><i class="fas fa-microphone"></i> Talks &amp; posters</h3>
-            <div class="talks">
-                <article class="talk reveal">
-                    <div class="talk-top"><span class="talk-type"><i class="fas fa-microphone"></i> Talk + Poster</span><span class="talk-date">Oct 2026</span></div>
-                    <h4>Feature Election</h4>
-                    <p class="talk-venue"><i class="fas fa-location-dot"></i> Federate AI Summit 2026, Boston</p>
-                    <a class="talk-action" href="#news-federate"><i class="fas fa-images"></i> Photos</a>
-                </article>
-                <article class="talk reveal">
-                    <div class="talk-top"><span class="talk-type"><i class="fas fa-microphone"></i> Talk</span><span class="talk-date">Sep 2026</span></div>
-                    <h4>Feature Election: Private Feature Selection for Tabular Data</h4>
-                    <p class="talk-venue"><i class="fas fa-location-dot"></i> NVIDIA FLARE Day 2026</p>
-                    <a class="talk-action" href="https://www.nvidia.com/en-us/on-demand/session/flareday2026-flare26a09/" target="_blank" rel="noopener"><i class="fas fa-play"></i> Watch on NVIDIA On-Demand</a>
-                </article>
-                <article class="talk reveal">
-                    <div class="talk-top"><span class="talk-type poster"><i class="fas fa-image"></i> Poster</span><span class="talk-date">2026</span></div>
-                    <h4>Feature Election in Flower</h4>
-                    <p class="talk-venue"><i class="fas fa-location-dot"></i> Flower AI Summit 2026</p>
-                    <a class="talk-action" href="https://flower.ai/apps/christofilojohn/feature-election" target="_blank" rel="noopener"><i class="fas fa-seedling"></i> Flower Hub app</a>
-                </article>
-                <article class="talk reveal">
-                    <div class="talk-top"><span class="talk-type"><i class="fas fa-microphone"></i> Paper talk</span><span class="talk-date">Sep 2025</span></div>
-                    <h4>FLASH</h4>
-                    <p class="talk-venue"><i class="fas fa-location-dot"></i> IEEE FLTA 2025, Dubrovnik</p>
-                    <p class="talk-award"><i class="fas fa-trophy"></i> Best Student Paper</p>
-                    <a class="talk-action" href="https://ieeexplore.ieee.org/document/11336571" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i> Read the paper</a>
-                </article>
-            </div>
-        </section>
-
-        <!-- Projects -->
+        <!-- Projects: the best six; the rest live in projects.html -->
         <section id="projects" class="section">
             <div class="section-header reveal">
-                <span class="section-num">06</span>
-                <h2 class="section-title">Featured Projects</h2>
+                <h2 class="section-title">Projects</h2>
             </div>
             <div class="projects-grid">
                 <article class="project-card reveal">
-                    <div class="project-thumb"><img src="images/projects/feature_election_diagram.svg" alt="FLASH feature election diagram" loading="lazy"></div>
+                    <div class="project-thumb thumb-art thumb-rose"><i class="fas fa-check-to-slot"></i><span>Feature Election</span></div>
                     <div class="project-body">
                         <div class="project-tags">
                             <span class="project-tag">Federated Learning</span>
-                            <span class="project-tag">NVIDIA FLARE</span>
-                            <span class="project-tag">Flower</span>
+                            <span class="project-tag">Open source</span>
                         </div>
-                        <h3>FLASH / Feature Election</h3>
-                        <p>A distributed algorithm that coordinates many independent data holders to find the most informative features without pooling their data, on heterogeneous (non-IID) data. Merged upstream into NVIDIA FLARE and launched on Flower Hub.</p>
-                        <a href="https://github.com/parasecurity/FLASH" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> Give us a <i class="fas fa-star"></i> on GitHub <i class="fas fa-arrow-right"></i></a>
-                        <a href="https://flower.ai/apps/christofilojohn/feature-election" target="_blank" rel="noopener" class="project-link"><i class="fas fa-seedling"></i> Flower Hub <i class="fas fa-arrow-right"></i></a>
-                        <a href="https://github.com/NVIDIA/NVFlare/tree/main/examples/advanced/feature_election" target="_blank" rel="noopener" class="project-link"><i class="fas fa-microchip"></i> NVIDIA FLARE example <i class="fas fa-arrow-right"></i></a>
+                        <h3>Feature Election</h3>
+                        <p>Independent data holders vote on the most informative features without pooling their data. Merged upstream into NVIDIA FLARE.</p>
+                        <div class="project-foot">
+                            <a href="https://github.com/NVIDIA/NVFlare/tree/main/examples/advanced/feature_election" target="_blank" rel="noopener" class="project-link">See it in NVIDIA FLARE <i class="fas fa-arrow-right"></i></a>
+                            <a href="https://github.com/parasecurity/FLASH" target="_blank" rel="noopener" class="project-gh" aria-label="Feature Election on GitHub" title="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
                     </div>
                 </article>
                 <article class="project-card reveal">
@@ -546,13 +163,14 @@
                     <div class="project-body">
                         <div class="project-tags">
                             <span class="project-tag">Agent swarms</span>
-                            <span class="project-tag">Python</span>
-                            <span class="project-tag">Azure</span>
+                            <span class="project-tag">Hackathon winner</span>
                         </div>
-                        <h3>Banjo Aeronautics <span class="award-pill"><i class="fas fa-trophy"></i> Hackathon Winner</span></h3>
-                        <p>Winning project at the Swarm Engineering Hackathon (Durable Intelligence × Anthropic × Microsoft). An agent swarm and a live ground dashboard running a simulated space program: tracking revenue, station health and rivals, advising the next move, and opening incidents when revenue drops.</p>
-                        <a href="https://github.com/lbakshi/systems-of-intelligence-hackathon" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> GitHub <i class="fas fa-arrow-right"></i></a>
-                        <a href="https://www.youtube.com/watch?v=ygnBblneDLY" target="_blank" rel="noopener" class="project-link"><i class="fab fa-youtube"></i> Watch the video <i class="fas fa-arrow-right"></i></a>
+                        <h3>Banjo Aeronautics</h3>
+                        <p>An agent swarm and live ground dashboard running a simulated space program. Won the Swarm Engineering Hackathon.</p>
+                        <div class="project-foot">
+                            <a href="https://www.youtube.com/watch?v=ygnBblneDLY" target="_blank" rel="noopener" class="project-link">Watch the video <i class="fas fa-arrow-right"></i></a>
+                            <a href="https://github.com/lbakshi/systems-of-intelligence-hackathon" target="_blank" rel="noopener" class="project-gh" aria-label="Banjo Aeronautics on GitHub" title="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
                     </div>
                 </article>
                 <article class="project-card reveal">
@@ -560,26 +178,13 @@
                     <div class="project-body">
                         <div class="project-tags">
                             <span class="project-tag">RAG</span>
-                            <span class="project-tag">LLM serving</span>
-                            <span class="project-tag">Low-resource language</span>
+                            <span class="project-tag">AI Quest Top Award</span>
                         </div>
-                        <h3>Irish Tunes <span class="award-pill"><i class="fas fa-trophy"></i> AI Quest Top Award</span></h3>
-                        <p>Teaches Irish (Gaeilge) through traditional songs. Retrieval over a curated corpus with an Irish-specialist 24B LLM, behind an LLM serving layer with automatic model fallback. €1.6k prize + €32k in compute.</p>
-                        <a href="https://irish-tunes.vercel.app" target="_blank" rel="noopener" class="project-link"><i class="fas fa-up-right-from-square"></i> Try it live <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </article>
-                <article class="project-card reveal">
-                    <div class="project-thumb thumb-art thumb-blue"><i class="fas fa-hard-drive"></i><span>winapfs</span></div>
-                    <div class="project-body">
-                        <div class="project-tags">
-                            <span class="project-tag">C / C++</span>
-                            <span class="project-tag">File systems</span>
-                            <span class="project-tag">Windows</span>
+                        <h3>Irish Tunes</h3>
+                        <p>Teaches Irish through traditional songs, with retrieval over a curated corpus and an Irish-specialist 24B LLM.</p>
+                        <div class="project-foot">
+                            <a href="https://irish-tunes.vercel.app" target="_blank" rel="noopener" class="project-link">Try it live <i class="fas fa-arrow-right"></i></a>
                         </div>
-                        <h3>winapfs</h3>
-                        <p>Mac (APFS) disks on Windows as ordinary drive letters. Runs the Linux APFS driver in user mode over WinFsp. Beta, with experimental write support.</p>
-                        <a href="https://christofilojohn.github.io/winapfs/" target="_blank" rel="noopener" class="project-link"><i class="fas fa-up-right-from-square"></i> Website <i class="fas fa-arrow-right"></i></a>
-                        <a href="https://github.com/christofilojohn/winapfs" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> GitHub <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </article>
                 <article class="project-card reveal">
@@ -587,14 +192,14 @@
                     <div class="project-body">
                         <div class="project-tags">
                             <span class="project-tag">iOS · iPadOS</span>
-                            <span class="project-tag">Focus timer</span>
                             <span class="project-tag">On-device</span>
                         </div>
                         <h3>Hora: Honest Timers</h3>
-                        <p>A calm focus timer for iPhone and iPad, for brains that lose track of time. See time shrink, run over without guilt and keep an honest log. No accounts, no tracking.</p>
-                        <a href="https://apps.apple.com/app/hora-honest-timers/id6836967851" target="_blank" rel="noopener" class="project-link"><i class="fab fa-app-store-ios"></i> Download on the App Store <i class="fas fa-arrow-right"></i></a>
-                        <a href="https://horaapp.pages.dev" target="_blank" rel="noopener" class="project-link"><i class="fas fa-up-right-from-square"></i> Website <i class="fas fa-arrow-right"></i></a>
-                        <a href="https://github.com/christofilojohn/hora-app" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> GitHub <i class="fas fa-arrow-right"></i></a>
+                        <p>A calm focus timer for brains that lose track of time. No accounts, no tracking.</p>
+                        <div class="project-foot">
+                            <a href="https://apps.apple.com/app/hora-honest-timers/id6836967851" target="_blank" rel="noopener" class="project-link">Get it on the App Store <i class="fas fa-arrow-right"></i></a>
+                            <a href="https://github.com/christofilojohn/hora-app" target="_blank" rel="noopener" class="project-gh" aria-label="Hora: Honest Timers on GitHub" title="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
                     </div>
                 </article>
                 <article class="project-card reveal">
@@ -603,324 +208,268 @@
                         <div class="project-tags">
                             <span class="project-tag">Information Retrieval</span>
                             <span class="project-tag">Apache Lucene</span>
-                            <span class="project-tag">FastAPI</span>
                         </div>
                         <h3>Hybrid Search Engine</h3>
-                        <p>BM25 lexical retrieval fused with SentenceTransformer dense retrieval via Reciprocal Rank Fusion — +27% MAP over BM25 on Cranfield (trec_eval), with parameter sweeps.</p>
-                        <a href="https://github.com/christofilojohn/A-poor-mans-hybrid-search" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> View on GitHub <i class="fas fa-arrow-right"></i></a>
+                        <p>BM25 fused with dense retrieval through Reciprocal Rank Fusion: +27% MAP over BM25 on Cranfield.</p>
+                        <div class="project-foot">
+                            <a href="https://github.com/christofilojohn/A-poor-mans-hybrid-search" target="_blank" rel="noopener" class="project-link">View on GitHub <i class="fas fa-arrow-right"></i></a>
+                        </div>
                     </div>
                 </article>
                 <article class="project-card reveal">
-                    <div class="project-thumb thumb-art thumb-amber"><i class="fas fa-rss"></i><span>Agent Feed</span></div>
+                    <div class="project-thumb thumb-art thumb-blue"><i class="fas fa-hard-drive"></i><span>winapfs</span></div>
                     <div class="project-body">
                         <div class="project-tags">
-                            <span class="project-tag">Local LLM</span>
-                            <span class="project-tag">RAG</span>
-                            <span class="project-tag">FastAPI</span>
+                            <span class="project-tag">C / C++</span>
+                            <span class="project-tag">File systems</span>
                         </div>
-                        <h3>Agent Feed</h3>
-                        <p>An AI-assisted RSS reader on a local, open LLM. Files articles into your topics by meaning, summarises and translates them, and answers questions with citations to its sources.</p>
-                        <a href="https://github.com/christofilojohn/AgentFeed" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> View on GitHub <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </article>
-                <article class="project-card reveal">
-                    <div class="project-thumb thumb-art thumb-blue"><i class="fas fa-dna"></i><span>FedGen · Cross-TRE</span></div>
-                    <div class="project-body">
-                        <div class="project-tags">
-                            <span class="project-tag">NVIDIA FLARE</span>
-                            <span class="project-tag">AWS</span>
-                            <span class="project-tag">Biobanks</span>
+                        <h3>winapfs</h3>
+                        <p>Opens Mac (APFS) disks on Windows as ordinary drive letters. In beta, with experimental write support.</p>
+                        <div class="project-foot">
+                            <a href="https://christofilojohn.github.io/winapfs/" target="_blank" rel="noopener" class="project-link">Visit the website <i class="fas fa-arrow-right"></i></a>
+                            <a href="https://github.com/christofilojohn/winapfs" target="_blank" rel="noopener" class="project-gh" aria-label="winapfs on GitHub" title="GitHub"><i class="fab fa-github"></i></a>
                         </div>
-                        <h3>Federated Biobank Analysis</h3>
-                        <p>Team FedGen: end-to-end FL prototype on NVIDIA FLARE + AWS for biobank-scale disease subtyping and genetic analysis (CMU × NVIDIA). Plus cross-TRE federated analytics that run where sensitive data lives (Nordic Biobank × NVIDIA).</p>
-                        <a href="https://osf.io/preprints/biohackrxiv/5psfj_v1" target="_blank" rel="noopener" class="project-link"><i class="fas fa-file-lines"></i> Read the preprint <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </article>
-                <article class="project-card reveal">
-                    <div class="project-thumb thumb-art thumb-violet"><i class="fas fa-users-rays"></i><span>PearArena</span></div>
-                    <div class="project-body">
-                        <div class="project-tags">
-                            <span class="project-tag">P2P</span>
-                            <span class="project-tag">Hyperswarm</span>
-                            <span class="project-tag">HackUPC 2026</span>
-                        </div>
-                        <h3>PearArena</h3>
-                        <p>Serverless peer-to-peer live-engagement platform (Q&amp;A wall, trivia, party game) on Pear runtime, Hypercore and Hyperswarm. Built in a team of 4 at HackUPC, Barcelona.</p>
-                        <a href="https://github.com/christofilojohn/PearArena" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> GitHub <i class="fas fa-arrow-right"></i></a>
-                        <a href="https://devpost.com/software/pearwall" target="_blank" rel="noopener" class="project-link"><i class="fas fa-trophy"></i> Devpost <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </article>
-                <article class="project-card reveal">
-                    <div class="project-thumb thumb-art thumb-teal"><i class="fas fa-road"></i><span>sumoMacGUI</span></div>
-                    <div class="project-body">
-                        <div class="project-tags">
-                            <span class="project-tag">SwiftUI</span>
-                            <span class="project-tag">Metal</span>
-                            <span class="project-tag">Traffic simulation</span>
-                        </div>
-                        <h3>sumoMacGUI</h3>
-                        <p>Native macOS GUI for Eclipse SUMO traffic simulations, built with SwiftUI, Metal and TraCI — the simulator front-end behind my multi-agent RL dissertation.</p>
-                        <a href="https://sumo-mac-gui.jchr2001.workers.dev/" target="_blank" rel="noopener" class="project-link"><i class="fas fa-up-right-from-square"></i> Website <i class="fas fa-arrow-right"></i></a>
-                        <a href="https://github.com/christofilojohn/sumoMacGUI" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> GitHub <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </article>
-                <article class="project-card reveal">
-                    <div class="project-thumb thumb-art thumb-rose"><i class="fas fa-cube"></i><span>GroundSense</span></div>
-                    <div class="project-body">
-                        <div class="project-tags">
-                            <span class="project-tag">3D segmentation</span>
-                            <span class="project-tag">ARKit · LiDAR</span>
-                            <span class="project-tag">Accessibility</span>
-                        </div>
-                        <h3>GroundSense</h3>
-                        <p>Open-vocabulary 3D scene segmentation and querying for visually impaired users: an iPhone streams RGB + LiDAR depth to a YOLO-Seg and depth-fusion backend that answers by voice and warns of obstacles.</p>
-                        <a href="https://github.com/christofilojohn/GroundSense" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> View on GitHub <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </article>
-                <article class="project-card reveal">
-                    <div class="project-thumb"><img src="images/projects/MacVision.png" alt="Mac Percept menu bar app" loading="lazy"></div>
-                    <div class="project-body">
-                        <div class="project-tags">
-                            <span class="project-tag">On-device ML</span>
-                            <span class="project-tag">macOS</span>
-                            <span class="project-tag">Swift</span>
-                        </div>
-                        <h3>Mac Percept</h3>
-                        <p>A macOS menu bar utility that runs on-device computer vision models in real time.</p>
-                        <a href="https://perceptapp.pages.dev/" target="_blank" rel="noopener" class="project-link"><i class="fas fa-up-right-from-square"></i> Website <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </article>
-                <article class="project-card reveal">
-                    <div class="project-thumb"><img src="images/projects/YOLO_tool.png" alt="YOLO AI-assisted annotation tool" loading="lazy"></div>
-                    <div class="project-body">
-                        <div class="project-tags">
-                            <span class="project-tag">YOLO</span>
-                            <span class="project-tag">Computer Vision</span>
-                            <span class="project-tag">Aquaculture</span>
-                        </div>
-                        <h3>YOLO AI-Assisted Annotation Tool</h3>
-                        <p>AI-assisted annotation tool with YOLO model integration, built for classifying Mediterranean fish fin quality at HCMR and adaptable to any binary classification project.</p>
-                        <a href="https://github.com/christofilojohn/YOLO-Annotation-Tool" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> Give us a <i class="fas fa-star"></i> on GitHub <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </article>
-                <article class="project-card reveal">
-                    <div class="project-thumb"><img src="images/projects/unity_tuc_project.png" alt="3D puzzle-adventure Unity game" loading="lazy"></div>
-                    <div class="project-body">
-                        <div class="project-tags">
-                            <span class="project-tag">Game Dev</span>
-                            <span class="project-tag">Unity</span>
-                            <span class="project-tag">3D Graphics</span>
-                        </div>
-                        <h3>3D Puzzle-Adventure Game</h3>
-                        <p>Custom Unity game featuring original artwork and puzzle mechanics, with 3D graphics techniques and game physics.</p>
-                        <a href="https://github.com/christofilojohn/graphics_tuc_project" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> View on GitHub <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </article>
             </div>
-            <details class="more-projects reveal">
-                <summary>More projects</summary>
+            <p class="section-more"><a href="projects.html" class="btn btn-ghost">All projects <i class="fas fa-arrow-right"></i></a></p>
+        </section>
+
+        <!-- Experience & Education -->
+        <section id="experience" class="section">
+            <div class="section-header reveal">
+                <h2 class="section-title">Experience</h2>
+            </div>
+            <div class="rows">
+                <article class="row reveal">
+                    <p class="row-meta">Aug 2025 – Aug 2026<span>Dublin</span></p>
+                    <div>
+                        <h3>MSc Dissertation Researcher</h3>
+                        <p class="row-sub">Trinity College Dublin · Supervisor: Prof. Vinny Cahill</p>
+                        <ul class="bullets">
+                            <li>Multi-agent reinforcement learning (MAPPO, IPPO) in PyTorch for motorway traffic management — Distinction (76%)</li>
+                            <li>Showed that the representation given to the centralised critic decides whether it beats independent learners; a compact agent-specific input closed the gap. Paper in preparation</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="row reveal">
+                    <p class="row-meta">Dec 2024 – Jul 2025<span>Remote</span></p>
+                    <div>
+                        <h3>ML &amp; Computer Vision Researcher</h3>
+                        <p class="row-sub">Hellenic Centre for Marine Research · Cure4Aqua (EU-funded)</p>
+                        <ul class="bullets">
+                            <li>Benchmarked YOLO v8–v12 under real conditions (YOLOv12s reached mAP 0.81 / 0.91), published as a first-author <a class="link" href="https://www.sciencedirect.com/science/article/pii/S0144860925001736" target="_blank" rel="noopener">paper in Aquacultural Engineering</a></li>
+                            <li>Curated large stereo image datasets and built the data pipeline and AI-assisted annotation tool the marine biologists relied on</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="row reveal">
+                    <p class="row-meta">Sep 2024 – May 2025<span>Chania</span></p>
+                    <div>
+                        <h3>AI Researcher, MEng Thesis</h3>
+                        <p class="row-sub">Technical University of Crete · Supervisor: Prof. Sotiris Ioannidis</p>
+                        <ul class="bullets">
+                            <li>Designed FLASH / Feature Election, which led to the Best Student Paper at IEEE FLTA 2025 and the upstream NVIDIA FLARE integration</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="row reveal">
+                    <p class="row-meta">Oct 2023 – Present</p>
+                    <div>
+                        <h3>Software Engineer (part-time)</h3>
+                        <p class="row-sub">Aquark</p>
+                        <ul class="bullets">
+                            <li>Building <a class="link" href="https://github.com/AquarkGR/Trident" target="_blank" rel="noopener">Trident</a>, an open-source planner/executor agent pipeline across Claude Code, the OpenAI Agents SDK and a local Qwen model</li>
+                            <li>Software and websites for the company</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="row reveal">
+                    <p class="row-meta">Jul – Aug 2023<span>Edinburgh</span></p>
+                    <div>
+                        <h3>Computer Vision Research Intern</h3>
+                        <p class="row-sub">Heriot-Watt University, <a class="link" href="https://bioml.eu.org/team/" target="_blank" rel="noopener">BCML Lab</a></p>
+                        <ul class="bullets">
+                            <li>Anomaly detection for fish-gill histopathology with biotech company EpitogenX, with automated <a class="link" href="https://qupath.github.io/" target="_blank" rel="noopener">QuPath</a> workflows in Groovy</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="row reveal">
+                    <p class="row-meta">Jan – Jul 2023<span>Chania</span></p>
+                    <div>
+                        <h3>Software Developer</h3>
+                        <p class="row-sub"><a class="link" href="https://www.tucer.tuc.gr/el/archiki" target="_blank" rel="noopener">TUCer Autonomous Racing Team</a></p>
+                        <ul class="bullets">
+                            <li>Autonomous driving algorithms with ROS and Python; competed in <a class="link" href="https://www.shellecomarathon.com/about/previous-seasons/2023-programme-on-track/regional-europe.html" target="_blank" rel="noopener">Shell Eco-marathon 2023</a>, Nogaro, France</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+            <h3 id="education" class="sub-heading reveal">Education</h3>
+            <div class="rows">
+                <article class="row reveal">
+                    <p class="row-meta">2025 – 2026<span>Dublin</span></p>
+                    <div>
+                        <h3>MSc Computer Science — Intelligent Systems</h3>
+                        <p class="row-sub">Trinity College Dublin · <strong>Distinction (75%)</strong></p>
+                        <ul class="bullets">
+                            <li>Information Retrieval 94%; 90%+ in coursework including Reinforcement Learning and Multi-agent Systems</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="row reveal">
+                    <p class="row-meta">2019 – 2025<span>Chania</span></p>
+                    <div>
+                        <h3>MEng Electrical &amp; Computer Engineering (5-year integrated)</h3>
+                        <p class="row-sub">Technical University of Crete · <strong>8.13 / 10</strong></p>
+                        <ul class="bullets">
+                            <li>10/10 in Distributed Systems, Computer Security and Computer Organization; 9/10 in Reinforcement Learning</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="row reveal">
+                    <p class="row-meta">2025</p>
+                    <div>
+                        <h3><a class="link" href="https://school2025.flta-conference.org/" target="_blank" rel="noopener">FLTA Federated Learning Summer School</a></h3>
+                        <p class="row-sub">Hands-on with Flower, Scaleout, NVIDIA FLARE and P2PFL</p>
+                    </div>
+                </article>
+                <article class="row reveal">
+                    <p class="row-meta">2016 – 2019</p>
+                    <div>
+                        <h3>High School</h3>
+                        <p class="row-sub">PIERCE — The American College of Greece · Student Board member (3 years), maths competition distinctions</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Publications, talks, awards -->
+        <section id="publications" class="section">
+            <div class="section-header reveal">
+                <h2 class="section-title">Publications &amp; Talks</h2>
+            </div>
+            <div class="pubs-layout">
+                <div class="rows reveal">
+                    <article class="row row-narrow">
+                        <p class="row-meta">2025</p>
+                        <div>
+                            <h3><a class="link" href="https://ieeexplore.ieee.org/document/11336571" target="_blank" rel="noopener">FLASH: Federated Learning with Attribute Selection and Hyperparameter Optimization</a></h3>
+                            <p class="row-sub"><strong>Best Student Paper</strong> · IEEE FLTA 2025, Dubrovnik · <a class="link" href="https://zenodo.org/records/18596175" target="_blank" rel="noopener">Preprint</a></p>
+                            <p class="authors">I. Christofilogiannis, G. Valavanis, A. Shevtsov, I. Lamprou, S. Ioannidis</p>
+                        </div>
+                    </article>
+                    <article class="row row-narrow">
+                        <p class="row-meta">2026</p>
+                        <div>
+                            <h3><a class="link" href="https://www.sciencedirect.com/science/article/pii/S0144860925001736" target="_blank" rel="noopener">Automatic Detection of Fin, Operculum &amp; Skin Deformities in Mediterranean Fish</a></h3>
+                            <p class="row-sub"><strong>Journal, first author</strong> · Aquacultural Engineering · Open access</p>
+                            <p class="authors">I. Christofilogiannis, D. Georgopoulou, C. Vouidaskis, Z. Choulakis, D. Voskakis, N. Papandroulakis</p>
+                        </div>
+                    </article>
+                    <article class="row row-narrow">
+                        <p class="row-meta">2026</p>
+                        <div>
+                            <h3><a class="link" href="https://towardsdatascience.com/voting-on-features-federated-feature-selection-without-sharing-data/" target="_blank" rel="noopener">Voting on Features: Federated Feature Selection Without Sharing Data</a></h3>
+                            <p class="row-sub"><strong>Editor's Pick</strong> · Towards Data Science</p>
+                        </div>
+                    </article>
+                    <article class="row row-narrow">
+                        <p class="row-meta">2026</p>
+                        <div>
+                            <h3><a class="link" href="papers/christofilogiannis_dissertation_abstract.pdf" target="_blank" rel="noopener">Multi-agent Reinforcement Learning for Travel Time Reliability</a></h3>
+                            <p class="row-sub">MSc dissertation, Distinction · Trinity College Dublin · Abstract only (closed access)</p>
+                        </div>
+                    </article>
+                    <article class="row row-narrow">
+                        <p class="row-meta">2026</p>
+                        <div>
+                            <h3><a class="link" href="https://osf.io/preprints/biohackrxiv/5psfj_v1" target="_blank" rel="noopener">Towards Federated Learning Across Biobanks: Prototype Software from the 2026 CMU–NVIDIA Hackathon</a></h3>
+                            <p class="row-sub">BioHackrXiv preprint · 100+ authors</p>
+                        </div>
+                    </article>
+                    <article class="row row-narrow">
+                        <p class="row-meta">2025</p>
+                        <div>
+                            <h3><a class="link" href="https://www.aquaeas.org" target="_blank" rel="noopener">Non-invasive Monitoring of Fish Morphometric Traits Using YOLO-based Computer Vision in Aquaculture</a></h3>
+                            <p class="row-sub">Aquaculture Europe 25, Valencia</p>
+                        </div>
+                    </article>
+                    <article class="row row-narrow">
+                        <p class="row-meta">2025</p>
+                        <div>
+                            <h3><a class="link" href="https://dias.library.tuc.gr/view/103131?locale=en" target="_blank" rel="noopener">Feature Selection in the Federated Machine Learning Setting</a></h3>
+                            <p class="row-sub">MEng thesis · Technical University of Crete</p>
+                        </div>
+                    </article>
+                </div>
+                <aside class="reveal">
+                    <h3 class="sub-heading">Talks &amp; posters</h3>
+                    <ul class="mini-list">
+                        <li><strong>Federate AI Summit, Boston</strong><span>Talk + poster · Oct 2026 · <a class="link" href="gallery.html">Photos</a></span></li>
+                        <li><strong>NVIDIA FLARE Day</strong><span>Talk · Sep 2026 · <a class="link" href="https://www.nvidia.com/en-us/on-demand/session/flareday2026-flare26a09/" target="_blank" rel="noopener">Watch</a></span></li>
+                        <li><strong>Flower AI Summit</strong><span>Poster · 2026 · <a class="link" href="https://flower.ai/apps/christofilojohn/feature-election" target="_blank" rel="noopener">App</a></span></li>
+                        <li><strong>IEEE FLTA, Dubrovnik</strong><span>Paper talk · Sep 2025</span></li>
+                    </ul>
+                    <h3 id="awards" class="sub-heading">Awards</h3>
+                    <ul class="mini-list">
+                        <li><strong>Swarm Engineering Hackathon Winner</strong><span>Durable Intelligence × Anthropic × Microsoft · Dec 2026</span></li>
+                        <li><strong>AI Quest for Ireland, Implementation Top Award</strong><span>Irish Tunes · €1.6k + €32k compute · 2026</span></li>
+                        <li><strong>CMU × NVIDIA Federated Learning Hackathon</strong><span>Best Documentation, Most Productive &amp; Most Innovative Team · Jan 2026</span></li>
+                        <li><strong>Best Student Paper</strong><span>IEEE FLTA · Sep 2025</span></li>
+                        <li><strong>TUC CTF Winner</strong><span><a class="link" href="https://edgeless-project.eu/edgeless-1st-code-camp/" target="_blank" rel="noopener">EDGELESS Code Camp</a> · 2023</span></li>
+                        <li><strong>ICPC SEERC Finalist</strong><span>Advanced past the Greek qualifier · 2023</span></li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section">
+            <div class="section-header reveal">
+                <h2 class="section-title">About</h2>
+            </div>
+            <div class="about-layout reveal">
+                <div>
+                    <p class="lead">ML research engineer with first-author research in federated ML and computer vision. I've also trained multi-agent RL policies for traffic control and shipped LLM-powered apps.</p>
+                    <p class="langs">Greek (native) · English (C1, IELTS 8.0) · French (A1) · Chinese (HSK2) · EU citizen</p>
+                </div>
                 <ul class="bullets">
-                    <li><a class="link" href="https://github.com/petrosmp/the_negotiator" target="_blank" rel="noopener">The Negotiator</a> — neural-network negotiation agent for multi-agent systems</li>
-                    <li><a class="link" href="https://github.com/petrosmp/distsys_mapreduce" target="_blank" rel="noopener">Map-Reduce on Kubernetes</a> — Longhorn storage and real-time cluster monitoring</li>
-                    <li><a class="link" href="https://github.com/christofilojohn/LargeAndSocialNetworks" target="_blank" rel="noopener">Network Queueing Simulator</a> — FCFS vs SITA for large-scale networks</li>
+                    <li><strong>I ship to production:</strong> Irish Tunes went from concept to a deployed web app; my first-ever NVIDIA FLARE contribution was merged upstream.</li>
+                    <li><strong>I pick up slack:</strong> hired at HCMR for ML, I also built the data pipeline and annotation tool the scientists relied on.</li>
+                    <li><strong>I measure before optimising:</strong> benchmark on real-world conditions, keep pipelines reproducible and documented.</li>
+                    <li><strong>I learn new stacks fast:</strong> shipped a native Swift/Metal app from a Python/C++ background.</li>
                 </ul>
+            </div>
+            <details class="skills reveal">
+                <summary>Skills and tools</summary>
+                <dl>
+                    <div><dt>Federated &amp; distributed ML</dt><dd>NVIDIA FLARE, Flower, feature selection, federated HPO, training-subset selection, non-IID benchmarking</dd></div>
+                    <div><dt>Deep learning &amp; RL</dt><dd>PyTorch, TensorFlow, scikit-learn, Hugging Face, MAPPO, IPPO, YOLO v8–v12 fine-tuning, CoreML, Metal</dd></div>
+                    <div><dt>Agents &amp; LLMs</dt><dd>Claude Code, Anthropic API, OpenAI Agents SDK, multi-agent pipelines, tool use, prompt engineering, human-in-the-loop reporting, multi-model routing and fallback, Qwen, llama.cpp, MLX</dd></div>
+                    <div><dt>Search &amp; RAG</dt><dd>BM25 + dense retrieval, Reciprocal Rank Fusion, Apache Lucene, trec_eval, grounded answers with citations</dd></div>
+                    <div><dt>Engineering</dt><dd>Python, Java, C/C++, Swift/Metal, SQL, FastAPI, Docker, Kubernetes, AWS</dd></div>
+                </dl>
             </details>
-        </section>
-
-        <!-- Awards -->
-        <section id="awards" class="section">
-            <div class="section-header reveal">
-                <span class="section-num">07</span>
-                <h2 class="section-title">Awards &amp; Hackathons</h2>
-            </div>
-            <div class="awards-grid">
-                <div class="award reveal">
-                    <i class="fas fa-trophy"></i>
-                    <div>
-                        <h3>Swarm Engineering Hackathon Winner</h3>
-                        <p>Durable Intelligence × Anthropic × Microsoft · Mountain View · Dec 2026 · <a class="link" href="#projects">project</a></p>
-                    </div>
-                </div>
-                <div class="award reveal">
-                    <i class="fas fa-trophy"></i>
-                    <div>
-                        <h3>Best Student Paper</h3>
-                        <p>IEEE FLTA 2025, Dubrovnik · Sep 2025</p>
-                    </div>
-                </div>
-                <div class="award reveal">
-                    <i class="fas fa-medal"></i>
-                    <div>
-                        <h3>Best Documentation, Most Productive &amp; Most Innovative Team</h3>
-                        <p>CMU × NVIDIA Federated Learning Hackathon · Jan 2026</p>
-                    </div>
-                </div>
-                <div class="award reveal">
-                    <i class="fas fa-award"></i>
-                    <div>
-                        <h3>Implementation Top Award</h3>
-                        <p>AI Quest for Ireland 2026 · Irish Tunes · €1.6k + €32k compute</p>
-                    </div>
-                </div>
-                <div class="award reveal">
-                    <i class="fas fa-laptop-code"></i>
-                    <div>
-                        <h3>HackUPC 2026</h3>
-                        <p>Universitat Politècnica de Catalunya, Barcelona · Apr 2026</p>
-                    </div>
-                </div>
-                <div class="award reveal">
-                    <i class="fas fa-flag-checkered"></i>
-                    <div>
-                        <h3>TUC CTF 2023 Winner · <a class="link" href="https://edgeless-project.eu/edgeless-1st-code-camp/" target="_blank" rel="noopener">EDGELESS Code Camp</a></h3>
-                        <p>Technical University of Crete</p>
-                    </div>
-                </div>
-                <div class="award reveal">
-                    <i class="fas fa-code"></i>
-                    <div>
-                        <h3>ICPC SEERC 2023 finalist</h3>
-                        <p>Advanced past the Greek qualifier (GRPC) to the regional</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Education -->
-        <section id="education" class="section">
-            <div class="section-header reveal">
-                <span class="section-num">08</span>
-                <h2 class="section-title">Education</h2>
-            </div>
-            <div class="edu-grid">
-                <div class="card edu-card reveal">
-                    <div class="edu-head">
-                        <div>
-                            <h3>Trinity College Dublin</h3>
-                            <p class="degree">MSc Computer Science — Intelligent Systems</p>
-                        </div>
-                        <span class="grade">Distinction · 75%</span>
-                    </div>
-                    <span class="date">2025 – 2026</span>
-                    <ul class="bullets">
-                        <li>Dissertation: multi-agent RL for motorway traffic management — Distinction (76%)</li>
-                        <li>Information Retrieval — Distinction (94%)</li>
-                        <li>Coursework 90%+ incl. Reinforcement Learning, Multi-agent Systems</li>
-                        <li>Winning team at the <a class="link" href="https://guides.library.cmu.edu/hackathon/2026" target="_blank" rel="noopener">CMU × NVIDIA Federated Learning Hackathon</a></li>
-                    </ul>
-                </div>
-                <div class="card edu-card reveal">
-                    <div class="edu-head">
-                        <div>
-                            <h3>Technical University of Crete</h3>
-                            <p class="degree">MEng Electrical &amp; Computer Engineering (5-year integrated)</p>
-                        </div>
-                        <span class="grade">8.13 / 10</span>
-                    </div>
-                    <span class="date">2019 – 2025</span>
-                    <ul class="bullets">
-                        <li>Thesis: <a class="link" href="https://dias.library.tuc.gr/view/103131?locale=en" target="_blank" rel="noopener">Feature Selection in the Federated Learning setting</a></li>
-                        <li>10/10 in Distributed Systems, Computer Security, and Computer Organization (pipelined processor built from scratch in VHDL); 9/10 in Reinforcement Learning</li>
-                    </ul>
-                </div>
-                <div class="card edu-card reveal">
-                    <h3>Training</h3>
-                    <ul class="bullets">
-                        <li><a class="link" href="https://school2025.flta-conference.org/" target="_blank" rel="noopener">FLTA Federated Learning Summer School 2025</a> — hands-on with Flower, Scaleout, NVIDIA FLARE and P2PFL</li>
-                        <li>PIERCE — The American College of Greece, High School 2016–2019 · Student Board member (3 years), maths competition distinctions</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <!-- Gallery -->
-        <section id="gallery" class="section">
-            <div class="section-header reveal">
-                <span class="section-num">09</span>
-                <h2 class="section-title">Life &amp; Adventures</h2>
-            </div>
-            <div class="gallery reveal">
-                <figure class="gallery-item" data-title="Philoxenia SF visit — Golden Gate Bridge">
-                    <img src="images/philoxenia_sf_golden_gate.jpg" alt="At the Golden Gate Bridge at sunset during the Philoxenia SF visit" loading="lazy">
-                    <figcaption class="gallery-caption">Philoxenia SF visit — Golden Gate</figcaption>
+            <div id="gallery" class="gallery gallery-strip reveal">
+                <figure class="gallery-item" data-title="At the Golden Gate Bridge at sunset">
+                    <img src="images/philoxenia_sf_golden_gate.jpg" alt="At the Golden Gate Bridge at sunset" loading="lazy">
+                    <figcaption class="gallery-caption">San Francisco</figcaption>
                 </figure>
-                <figure class="gallery-item" data-title="Philoxenia SF visit — San Francisco by night">
-                    <img src="images/philoxenia_sf_night.jpg" alt="Group photo above the San Francisco skyline at night during the Philoxenia SF visit" loading="lazy">
-                    <figcaption class="gallery-caption">Philoxenia SF visit — December 2026</figcaption>
-                </figure>
-                <figure class="gallery-item" data-title="Swarm Engineering Hackathon — Winners on stage, December 2026">
-                    <img src="images/swarm_hackathon_stage.jpg" alt="Winning teams on stage at the Swarm Engineering Hackathon, Durable Intelligence × Anthropic × Microsoft" loading="lazy">
-                    <figcaption class="gallery-caption">Swarm Engineering Hackathon — winners · December 2026</figcaption>
-                </figure>
-                <figure class="gallery-item" data-title="Swarm Engineering Hackathon — Team selfie, December 2026">
-                    <img src="images/swarm_hackathon_team.jpg" alt="Team selfie on stage at the Swarm Engineering Hackathon" loading="lazy">
-                    <figcaption class="gallery-caption">Swarm Engineering Hackathon — team · December 2026</figcaption>
-                </figure>
-                <figure class="gallery-item" data-title="Swarm Engineering Hackathon — The stage, December 2026">
-                    <img src="images/swarm_hackathon_venue.jpg" alt="Swarm Engineering stage at Microsoft" loading="lazy">
-                    <figcaption class="gallery-caption">Swarm Engineering stage, Microsoft · December 2026</figcaption>
-                </figure>
-                <figure class="gallery-item" data-title="Federate AI Summit 2026, Boston">
-                    <img src="images/federate_summit_talk.jpg" alt="Federate AI Summit 2026, Boston" loading="lazy">
-                    <figcaption class="gallery-caption">Federate AI Summit 2026, Boston</figcaption>
-                </figure>
-                <figure class="gallery-item" data-title="Federate AI Summit 2026 — Interview">
-                    <img src="images/federate_summit_interview.jpg" alt="Federate AI Summit 2026 — Interview" loading="lazy">
-                    <figcaption class="gallery-caption">Federate AI Summit — Interview</figcaption>
-                </figure>
-                <figure class="gallery-item" data-title="MIT, Cambridge MA">
-                    <img src="images/mit_boston.jpg" alt="MIT, Cambridge MA" loading="lazy">
-                    <figcaption class="gallery-caption">MIT, Cambridge MA</figcaption>
-                </figure>
-                <figure class="gallery-item" data-title="FLTA Conference 2025">
-                    <img src="images/FLTA1.jpeg" alt="FLTA Conference 2025" loading="lazy">
-                    <figcaption class="gallery-caption">FLTA Conference 2025</figcaption>
-                </figure>
-                <figure class="gallery-item" data-title="FLTA Conference 2025 — Presentation">
-                    <img src="images/FLTA2.jpeg" alt="FLTA Conference 2025 — Presentation" loading="lazy">
-                    <figcaption class="gallery-caption">FLTA Conference 2025 — Presentation</figcaption>
+                <figure class="gallery-item" data-title="In front of the MIT Great Dome">
+                    <img src="images/mit_boston.jpg" alt="In front of the MIT Great Dome" loading="lazy">
+                    <figcaption class="gallery-caption">MIT, Cambridge</figcaption>
                 </figure>
                 <figure class="gallery-item" data-title="Dubrovnik">
                     <img src="images/DUBROVNIK.jpeg" alt="Dubrovnik" loading="lazy">
                     <figcaption class="gallery-caption">Dubrovnik</figcaption>
                 </figure>
-                <figure class="gallery-item" data-title="FLTA Summer School 2025 — Project">
-                    <img src="images/FLTA_project.jpg" alt="FLTA Summer School 2025 — Project" loading="lazy">
-                    <figcaption class="gallery-caption">FLTA Summer School 2025 — Project</figcaption>
-                </figure>
-                <figure class="gallery-item" data-title="FLTA Summer School 2025">
-                    <img src="images/FLTA.jpg" alt="FLTA Summer School 2025" loading="lazy">
-                    <figcaption class="gallery-caption">FLTA Summer School 2025</figcaption>
-                </figure>
-                <figure class="gallery-item" data-title="Edinburgh Internship">
-                    <img src="images/edinburgh.jpg" alt="Edinburgh Internship" loading="lazy">
-                    <figcaption class="gallery-caption">Edinburgh Internship</figcaption>
-                </figure>
-                <figure class="gallery-item" data-title="Edinburgh">
-                    <img src="images/edinburgh2.jpg" alt="Edinburgh" loading="lazy">
-                    <figcaption class="gallery-caption">Edinburgh</figcaption>
-                </figure>
-                <figure class="gallery-item" data-title="Antalya, Turkey">
-                    <img src="images/antalya.jpeg" alt="Antalya, Turkey" loading="lazy">
-                    <figcaption class="gallery-caption">Antalya, Turkey</figcaption>
-                </figure>
-                <figure class="gallery-item" data-title="EDGELESS Code Camp">
-                    <img src="images/EDGELESS.jpg" alt="EDGELESS Code Camp" loading="lazy">
-                    <figcaption class="gallery-caption">EDGELESS Code Camp</figcaption>
-                </figure>
-                <figure class="gallery-item" data-title="Bulgaria — Erasmus">
-                    <img src="images/vidin.jpg" alt="Bulgaria — Erasmus" loading="lazy">
-                    <figcaption class="gallery-caption">Bulgaria — Erasmus</figcaption>
-                </figure>
                 <figure class="gallery-item" data-title="Omalos, Crete">
                     <img src="images/omalos.png" alt="Omalos, Crete" loading="lazy">
                     <figcaption class="gallery-caption">Omalos, Crete</figcaption>
                 </figure>
-                <figure class="gallery-item" data-title="TUCer Team">
-                    <img src="images/tucer2.jpg" alt="TUCer Team" loading="lazy">
-                    <figcaption class="gallery-caption">TUCer Team</figcaption>
-                </figure>
             </div>
+            <p class="section-more"><a class="link" href="gallery.html">More photos</a></p>
         </section>
 
         <!-- Contact -->
@@ -928,7 +477,6 @@
             <div class="contact-card reveal">
                 <canvas class="contact-net" id="contactNet" aria-hidden="true"></canvas>
                 <div class="contact-inner">
-                    <p class="hero-eyebrow">10 — Contact</p>
                     <h2>Let's Connect</h2>
                     <p>Working on federated learning, privacy-preserving ML, agent swarms or reinforcement learning? I'd love to hear about it.</p>
                     <div class="contact-links">
@@ -955,327 +503,6 @@
     <!-- Scroll to top -->
     <button class="to-top" id="toTop" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
 
-    <script>
-        // ---------- Theme toggle ----------
-        const themeToggle = document.getElementById('themeToggle');
-        const themeIcon = themeToggle.querySelector('i');
-        const savedTheme = localStorage.getItem('theme');
-        if (savedTheme === 'light') {
-            document.documentElement.setAttribute('data-theme', 'light');
-            themeIcon.className = 'fas fa-moon';
-        }
-        themeToggle.addEventListener('click', () => {
-            const isLight = document.documentElement.getAttribute('data-theme') === 'light';
-            if (isLight) {
-                document.documentElement.removeAttribute('data-theme');
-                localStorage.setItem('theme', 'dark');
-                themeIcon.className = 'fas fa-sun';
-            } else {
-                document.documentElement.setAttribute('data-theme', 'light');
-                localStorage.setItem('theme', 'light');
-                themeIcon.className = 'fas fa-moon';
-            }
-        });
-
-        // ---------- Mobile menu ----------
-        const menuBtn = document.getElementById('menuBtn');
-        const navLinks = document.getElementById('navLinks');
-        menuBtn.addEventListener('click', () => {
-            navLinks.classList.toggle('open');
-            menuBtn.querySelector('i').className = navLinks.classList.contains('open') ? 'fas fa-times' : 'fas fa-bars';
-        });
-        navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-            navLinks.classList.remove('open');
-            menuBtn.querySelector('i').className = 'fas fa-bars';
-        }));
-
-        // ---------- Typewriter ----------
-        const typeTarget = document.getElementById('typewriter');
-        const typeText = 'Electrical & Computer Engineer and federated learning researcher: I build models that learn across data silos without moving the data.';
-        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        if (reduceMotion) {
-            typeTarget.textContent = typeText;
-        } else {
-            let i = 0;
-            setTimeout(function type() {
-                if (i < typeText.length) {
-                    typeTarget.textContent += typeText.charAt(i++);
-                    setTimeout(type, 28);
-                }
-            }, 600);
-        }
-
-        // ---------- Reveal on scroll ----------
-        const observer = new IntersectionObserver(entries => {
-            entries.forEach(e => {
-                if (e.isIntersecting) {
-                    e.target.classList.add('visible');
-                    observer.unobserve(e.target);
-                }
-            });
-        }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
-        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-        // ---------- Lightbox ----------
-        const lightbox = document.getElementById('lightbox');
-        const lightboxImg = document.getElementById('lightboxImg');
-        document.querySelectorAll('.gallery-item').forEach(item => {
-            item.addEventListener('click', () => {
-                lightboxImg.src = item.querySelector('img').src;
-                lightboxImg.alt = item.dataset.title || '';
-                lightbox.classList.add('show');
-                document.body.style.overflow = 'hidden';
-            });
-        });
-        function closeLightbox() {
-            lightbox.classList.remove('show');
-            document.body.style.overflow = '';
-        }
-        lightbox.addEventListener('click', closeLightbox);
-        document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
-        document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
-
-        // ---------- Contact background: a drifting federated network ----------
-        // Nodes drift and link up when close; "model updates" travel along the links.
-        (function () {
-            const canvas = document.getElementById('contactNet');
-            const card = canvas.parentElement;
-            const ctx = canvas.getContext('2d');
-            let w, h, dpr, nodes = [], packets = [], running = false, mouse = null;
-
-            function colors() {
-                const cs = getComputedStyle(document.documentElement);
-                return { a: cs.getPropertyValue('--accent').trim(), b: cs.getPropertyValue('--accent-2').trim() };
-            }
-            function resize() {
-                dpr = Math.min(window.devicePixelRatio || 1, 2);
-                w = card.clientWidth; h = card.clientHeight;
-                canvas.width = w * dpr; canvas.height = h * dpr;
-                ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-                const count = Math.round(Math.min(46, Math.max(18, w * h / 9000)));
-                nodes = Array.from({ length: count }, () => ({
-                    x: Math.random() * w, y: Math.random() * h,
-                    vx: (Math.random() - 0.5) * 0.35, vy: (Math.random() - 0.5) * 0.35,
-                    r: 1.6 + Math.random() * 2.2, alt: Math.random() < 0.35
-                }));
-                packets = [];
-            }
-            const linkDist = () => Math.min(170, w / 5);
-
-            function frame() {
-                if (!running) return;
-                const c = colors(), L = linkDist();
-                ctx.clearRect(0, 0, w, h);
-                for (const n of nodes) {
-                    n.x += n.vx; n.y += n.vy;
-                    if (n.x < 0 || n.x > w) n.vx *= -1;
-                    if (n.y < 0 || n.y > h) n.vy *= -1;
-                }
-                ctx.lineWidth = 1;
-                for (let i = 0; i < nodes.length; i++) {
-                    for (let j = i + 1; j < nodes.length; j++) {
-                        const p = nodes[i], q = nodes[j];
-                        const d = Math.hypot(p.x - q.x, p.y - q.y);
-                        if (d < L) {
-                            ctx.globalAlpha = (1 - d / L) * 0.45;
-                            ctx.strokeStyle = p.alt ? c.b : c.a;
-                            ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke();
-                            if (Math.random() < 0.0016 && packets.length < 14) packets.push({ p, q, t: 0 });
-                        }
-                    }
-                    if (mouse) {
-                        const p = nodes[i], d = Math.hypot(p.x - mouse.x, p.y - mouse.y);
-                        if (d < L * 1.3) {
-                            ctx.globalAlpha = (1 - d / (L * 1.3)) * 0.7;
-                            ctx.strokeStyle = c.a;
-                            ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
-                        }
-                    }
-                }
-                for (const n of nodes) {
-                    ctx.globalAlpha = 0.85;
-                    ctx.fillStyle = n.alt ? c.b : c.a;
-                    ctx.beginPath(); ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2); ctx.fill();
-                }
-                packets = packets.filter(k => k.t <= 1);
-                for (const k of packets) {
-                    k.t += 0.012;
-                    const x = k.p.x + (k.q.x - k.p.x) * k.t, y = k.p.y + (k.q.y - k.p.y) * k.t;
-                    ctx.globalAlpha = 1;
-                    ctx.fillStyle = c.a;
-                    ctx.shadowColor = c.a; ctx.shadowBlur = 10;
-                    ctx.beginPath(); ctx.arc(x, y, 2.4, 0, Math.PI * 2); ctx.fill();
-                    ctx.shadowBlur = 0;
-                }
-                ctx.globalAlpha = 1;
-                requestAnimationFrame(frame);
-            }
-
-            resize();
-            new ResizeObserver(resize).observe(card);
-            card.addEventListener('pointermove', e => {
-                const r = card.getBoundingClientRect();
-                mouse = { x: e.clientX - r.left, y: e.clientY - r.top };
-            });
-            card.addEventListener('pointerleave', () => { mouse = null; });
-
-            if (reduceMotion) { running = true; frame(); running = false; return; }
-            new IntersectionObserver(([e]) => {
-                const was = running; running = e.isIntersecting;
-                if (running && !was) requestAnimationFrame(frame);
-            }).observe(card);
-        })();
-
-        // ---------- Scroll to top ----------
-        const toTop = document.getElementById('toTop');
-        window.addEventListener('scroll', () => {
-            toTop.classList.toggle('show', window.scrollY > 600);
-        }, { passive: true });
-        toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-    </script>
-    <!-- Test theme extras: dropdown menus and collapsed detail. Remove with cooked.css to restore the original page. -->
-    <script>
-        // ---------- Nav dropdowns ----------
-        const navGroups = document.querySelectorAll('.nav-group');
-        const closeMenus = () => navGroups.forEach(g => {
-            g.classList.remove('open');
-            g.querySelector('.nav-trigger').setAttribute('aria-expanded', 'false');
-        });
-        navGroups.forEach(group => {
-            const trigger = group.querySelector('.nav-trigger');
-            trigger.addEventListener('click', () => {
-                const willOpen = !group.classList.contains('open');
-                closeMenus();
-                if (willOpen) { group.classList.add('open'); trigger.setAttribute('aria-expanded', 'true'); }
-            });
-            group.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenus));
-            // Hovering one menu closes any other that was opened by a click, so two are never open together.
-            group.addEventListener('mouseenter', () => navGroups.forEach(other => {
-                if (other === group) return;
-                other.classList.remove('open');
-                other.querySelector('.nav-trigger').setAttribute('aria-expanded', 'false');
-            }));
-        });
-        document.addEventListener('click', e => { if (!e.target.closest('.nav-group')) closeMenus(); });
-        document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenus(); });
-
-        // ---------- Less text up front: keep the first point, fold the rest ----------
-        const fold = (label, className) => {
-            const details = document.createElement('details');
-            details.className = className;
-            const summary = document.createElement('summary');
-            summary.textContent = label;
-            details.appendChild(summary);
-            return details;
-        };
-        document.querySelectorAll('.timeline-item .bullets, .pub .bullets').forEach(list => {
-            const extra = [...list.children].slice(1);
-            if (!extra.length) return;
-            const details = fold(`${extra.length} more`, 'more');
-            const rest = document.createElement('ul');
-            rest.className = 'bullets';
-            extra.forEach(li => rest.appendChild(li));
-            details.appendChild(rest);
-            list.after(details);
-        });
-        // ---------- Carousels: each card list becomes one swipeable row with previous / next buttons ----------
-        const makeCarousel = (track, label) => {
-            const cards = [...track.children];
-            if (cards.length < 2) return;
-            track.classList.add('carousel-track');
-            const bar = document.createElement('div');
-            bar.className = 'carousel-bar';
-            bar.innerHTML = '<span class="carousel-count"></span>'
-                + `<button class="carousel-btn" type="button" aria-label="Previous ${label}"><i class="fas fa-arrow-left"></i></button>`
-                + `<button class="carousel-btn" type="button" aria-label="Next ${label}"><i class="fas fa-arrow-right"></i></button>`;
-            track.before(bar);
-            const [prev, next] = bar.querySelectorAll('button');
-            const count = bar.querySelector('.carousel-count');
-            cards.forEach(c => c.classList.add('visible'));
-            const gap = () => parseFloat(getComputedStyle(track).columnGap) || 0;
-            const step = () => cards[0].getBoundingClientRect().width + gap();
-            const perPage = () => Math.max(1, Math.floor((track.clientWidth + gap()) / step()));
-            const sync = () => {
-                const max = track.scrollWidth - track.clientWidth;
-                prev.disabled = track.scrollLeft <= 2;
-                next.disabled = track.scrollLeft >= max - 2;
-                bar.hidden = max <= 2;
-                const first = next.disabled && max > 2
-                    ? cards.length - perPage() + 1
-                    : Math.min(cards.length, Math.round(track.scrollLeft / step()) + 1);
-                const last = Math.min(cards.length, first + perPage() - 1);
-                // one card on screen reads "7 of 7", several read "4\u20136 of 13"
-                count.textContent = `${last > first ? `${first}\u2013${last}` : first} of ${cards.length}`;
-            };
-            prev.addEventListener('click', () => track.scrollBy({ left: -step() * perPage() }));
-            next.addEventListener('click', () => track.scrollBy({ left: step() * perPage() }));
-            track.addEventListener('scroll', sync, { passive: true });
-            window.addEventListener('resize', sync);
-            sync();
-        };
-        [['.projects-grid', 'projects'], ['.pub-list', 'publications'], ['.talks', 'talks'],
-         ['.awards-grid', 'awards'], ['.edu-grid', 'education'], ['#gallery .gallery', 'photos']]
-            .forEach(([selector, label]) => document.querySelectorAll(selector).forEach(t => makeCarousel(t, label)));
-
-        // ---------- Experience: dates on the left, a rail in the middle, one card per role ----------
-        const timeline = document.querySelector('#experience .timeline');
-        if (timeline) {
-            timeline.classList.add('xp');
-            timeline.closest('.card')?.classList.add('xp-wrap');
-            timeline.querySelectorAll('.timeline-item').forEach(item => {
-                const h3 = item.querySelector('h3');
-                const date = item.querySelector('.date');
-                if (!h3 || !date) return;
-                // "Dublin \u2014 Aug 2025 \u2013 Aug 2026 \u00b7 Supervisor: \u2026" -> where / when / extra
-                let rest = date.innerHTML.trim(), where = '', extra = '';
-                const dash = rest.indexOf(' \u2014 ');
-                if (dash > -1) { where = rest.slice(0, dash); rest = rest.slice(dash + 3); }
-                const cut = rest.search(/ \u00b7 | \(/);
-                if (cut > -1) {
-                    extra = rest.slice(cut).replace(/^ \u00b7 /, '').replace(/^ \(([\s\S]*)\)$/, '$1');
-                    rest = rest.slice(0, cut);
-                }
-                const meta = document.createElement('div');
-                meta.className = 'xp-meta';
-                meta.innerHTML = `<span class="xp-when">${rest}</span>` + (where ? `<span class="xp-where">${where}</span>` : '');
-
-                const org = h3.querySelector('.org');
-                const role = (h3.firstChild?.textContent ?? '').replace(/\s*\u00b7\s*$/, '').trim();
-                const body = document.createElement('div');
-                body.className = 'xp-body';
-                const head = document.createElement('div');
-                head.className = 'xp-head';
-                if (role) h3.textContent = role;
-                head.appendChild(h3);
-                if (/present/i.test(rest)) {
-                    item.classList.add('current');
-                    head.insertAdjacentHTML('beforeend', '<span class="xp-now">Now</span>');
-                }
-                body.appendChild(head);
-                if (org) {
-                    const line = document.createElement('p');
-                    line.className = 'xp-org';
-                    line.appendChild(org);
-                    if (extra) line.insertAdjacentHTML('beforeend', `<span class="xp-extra">${extra}</span>`);
-                    body.appendChild(line);
-                }
-                date.remove();
-                [...item.children].forEach(child => body.appendChild(child));
-                item.append(meta, body);
-            });
-        }
-
-        // Skill chip cards move behind one expander; "How I work" stays visible.
-        const bento = document.querySelector('#about .bento');
-        if (bento) {
-            const cards = [...bento.children].filter(c => !c.classList.contains('span-all'));
-            const details = fold('Skills and tools', 'more more-block');
-            const grid = document.createElement('div');
-            grid.className = 'bento';
-            cards.forEach(c => { c.classList.add('visible'); grid.appendChild(c); });
-            details.appendChild(grid);
-            bento.after(details);
-        }
-    </script>
+    <script src="site.js?v=20261224"></script>
 </body>
 </html>
