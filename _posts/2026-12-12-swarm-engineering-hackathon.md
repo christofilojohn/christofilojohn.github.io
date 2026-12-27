@@ -1,6 +1,6 @@
 ---
 title: Banjo Aeronautics wins the Swarm Engineering Hackathon
-when: December 2026 · Mountain View
+when: December 2026 · Sunnyvale
 summary: We built an agent swarm that ran a simulated space program, and won the hackathon run by Durable Intelligence, Anthropic and Microsoft.
 photos:
   - src: /images/swarm_hackathon_stage.jpg
