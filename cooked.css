@@ -271,6 +271,8 @@ footer { color: var(--text-faint); }
 
 /* ---------- blog ---------- */
 .post-when { font: 500 0.8rem/1.6 var(--font-mono); color: var(--text-faint); }
+.photo-credit { font-size: 0.85rem; color: var(--text-faint); }
+.post-card .photo-credit { position: relative; z-index: 1; width: fit-content; margin-top: 10px; } /* stays clickable above the card link */
 .post-list { display: grid; gap: 24px; }
 .post-card {
     position: relative;

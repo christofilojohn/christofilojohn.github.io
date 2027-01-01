@@ -20,6 +20,9 @@ layout: site
         {%- endif %}
         <div class="post-body">
             {{ content }}
+            {%- if page.photo_credit %}
+            <p class="photo-credit">Photos by <a class="link" href="{{ page.photo_credit.url }}" target="_blank" rel="noopener">{{ page.photo_credit.name }}</a></p>
+            {%- endif %}
             {%- if page.links %}
             <p class="post-links">
                 {%- for l in page.links %}

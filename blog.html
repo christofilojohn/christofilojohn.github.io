@@ -21,6 +21,9 @@ permalink: /blog/
                     <h2><a href="{% if post.external %}{{ post.external }}" target="_blank" rel="noopener{% else %}{{ post.url }}{% endif %}">{{ post.title | escape }}</a></h2>
                     <p>{{ post.summary }}</p>
                     <span class="project-link">{% if post.external %}Read on {{ post.source }}{% else %}Read more{% endif %} <i class="fas fa-arrow-right"></i></span>
+                    {%- if post.photo_credit %}
+                    <p class="photo-credit">Photo by <a class="link" href="{{ post.photo_credit.url }}" target="_blank" rel="noopener">{{ post.photo_credit.name }}</a></p>
+                    {%- endif %}
                 </div>
             </article>
             {%- endfor %}

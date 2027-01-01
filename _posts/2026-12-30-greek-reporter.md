@@ -4,6 +4,9 @@ when: 30 December 2026 · In the press
 summary: Greek Reporter interviewed me about Banjo Aeronautics, the AI that talked me out of a Moon base, and building AI in Greece.
 external: https://greekreporter.com/2026/12/30/greek-engineer-microsoft-anthropic-ai-competition-silicon-valley/
 source: Greek Reporter
+photo_credit:
+  name: Kevin Mei
+  url: https://www.linkedin.com/in/kevinjmei/
 photos:
   - src: /images/swarm_hackathon_john.jpg
     alt: John listening to a teammate in the audience at the Swarm Engineering Hackathon
