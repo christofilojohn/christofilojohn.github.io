@@ -211,6 +211,8 @@ footer { color: var(--text-faint); }
 
 /* ---------- project cards ---------- */
 .project-tag { border: 0; background: var(--mint); }
+.project-body .bullets { margin-top: 10px; }
+.project-body .bullets li { margin-bottom: 0; }
 .project-foot { display: flex; align-items: center; justify-content: space-between; margin-top: 16px; }
 .project-foot .project-link { margin-top: 0; }
 .project-gh { font-size: 1.25rem; line-height: 1; color: var(--ink); }
