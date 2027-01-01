@@ -125,6 +125,8 @@ h1, h2, h3, h4 { letter-spacing: -0.02em; }
     -webkit-backdrop-filter: none;
 }
 .cred i { color: var(--ink); }
+.cred .cred-out { font-size: 0.65rem; color: var(--accent); }
+a.cred:hover { background: var(--peach); }
 
 /* ---------- buttons ---------- */
 .btn {
