@@ -18,9 +18,9 @@ permalink: /blog/
                 {%- endif %}
                 <div>
                     <p class="post-when">{{ post.when }}</p>
-                    <h2><a href="{{ post.url }}">{{ post.title | escape }}</a></h2>
+                    <h2><a href="{% if post.external %}{{ post.external }}" target="_blank" rel="noopener{% else %}{{ post.url }}{% endif %}">{{ post.title | escape }}</a></h2>
                     <p>{{ post.summary }}</p>
-                    <span class="project-link">Read more <i class="fas fa-arrow-right"></i></span>
+                    <span class="project-link">{% if post.external %}Read on {{ post.source }}{% else %}Read more{% endif %} <i class="fas fa-arrow-right"></i></span>
                 </div>
             </article>
             {%- endfor %}

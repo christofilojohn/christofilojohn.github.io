@@ -6,6 +6,8 @@ photos:                            # the first one is the cover; all are optiona
   - src: /images/example.jpg
     alt: What the photo shows
     caption: Short caption
+# external: https://example.com     # for press: cards open this link instead of the post
+# source: Publication name
 links:                             # optional buttons under the text
   - label: Watch the video
     url: https://example.com

@@ -87,13 +87,13 @@ image: /images/profile.jpeg
                 </a>
                 <div id="news" class="latest reveal">
                     <h3 class="sub-heading">Latest</h3>
-                    {%- for post in site.posts limit: 2 %}
+                    {%- for post in site.posts limit: 3 %}
                     <article>
                         <img src="{{ post.photos[0].src }}" alt="" loading="lazy">
                         <div>
                             <h4>{{ post.title | escape }}</h4>
                             <p>{{ post.when }}</p>
-                            <a class="link" href="{{ post.url }}">Read more</a>
+                            <a class="link" href="{% if post.external %}{{ post.external }}" target="_blank" rel="noopener{% else %}{{ post.url }}{% endif %}">{% if post.external %}Read on {{ post.source }}{% else %}Read more{% endif %}</a>
                         </div>
                     </article>
                     {%- endfor %}
@@ -331,6 +331,10 @@ image: /images/profile.jpeg
                         <li><strong>NVIDIA FLARE Day</strong><span>Talk · Sep 2026 · <a class="link" href="https://www.nvidia.com/en-us/on-demand/session/flareday2026-flare26a09/" target="_blank" rel="noopener">Watch</a></span></li>
                         <li><strong>Flower AI Summit</strong><span>Poster · 2026 · <a class="link" href="https://flower.ai/apps/christofilojohn/feature-election" target="_blank" rel="noopener">App</a></span></li>
                         <li><strong>IEEE FLTA, Dubrovnik</strong><span>Paper talk · Sep 2025</span></li>
+                    </ul>
+                    <h3 id="press" class="sub-heading">In the press</h3>
+                    <ul class="mini-list">
+                        <li><strong>Greek Reporter</strong><span>Interview on our hackathon win · Dec 2026 · <a class="link" href="https://greekreporter.com/2026/12/30/greek-engineer-microsoft-anthropic-ai-competition-silicon-valley/" target="_blank" rel="noopener">Read</a></span></li>
                     </ul>
                     <h3 id="awards" class="sub-heading">Awards</h3>
                     <ul class="mini-list">

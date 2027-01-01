@@ -292,6 +292,7 @@ footer { color: var(--text-faint); }
 .post-card:focus-within { outline: 3px solid var(--flame); outline-offset: 3px; }
 .post-card p:not(.post-when) { color: var(--text-dim); }
 
+.post-photos > :only-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
 .post-head h1 { max-width: 20em; margin: 14px 0 0; font-size: clamp(2rem, 5vw, 3rem); }
 .page-head .post-when { margin-top: 14px; }
 .post-body { max-width: 680px; margin: 40px auto 0; font-size: 1.1rem; line-height: 1.8; }
